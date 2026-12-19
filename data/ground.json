@@ -774,7 +774,7 @@
        447
       ]
      ],
-     "top": 40.0
+     "top": 40
     },
     {
      "n": 8,
@@ -928,7 +928,7 @@
        411
       ]
      ],
-     "top": 80.0
+     "top": 80
     },
     {
      "n": 15,
@@ -1062,6 +1062,86 @@
      ],
      "top": 114.286
     }
+   ],
+   "guards": [
+    {
+     "a": [
+      48,
+      445.5
+     ],
+     "b": [
+      138,
+      445.5
+     ],
+     "za": 5.714,
+     "zb": 57.143,
+     "note": "north side of the lower flight"
+    },
+    {
+     "a": [
+      138,
+      445.5
+     ],
+     "b": [
+      172.5,
+      445.5
+     ],
+     "za": 57.143,
+     "zb": 57.143,
+     "note": "north side of landing 10"
+    },
+    {
+     "a": [
+      48,
+      412.6
+     ],
+     "b": [
+      104,
+      412.6
+     ],
+     "za": 5.714,
+     "zb": 37.714,
+     "note": "well side of the lower flight (until it meets the upper flight)"
+    },
+    {
+     "a": [
+      138,
+      409.4
+     ],
+     "b": [
+      48,
+      409.4
+     ],
+     "za": 68.571,
+     "zb": 120,
+     "note": "well side of the upper flight"
+    },
+    {
+     "a": [
+      172.5,
+      376.5
+     ],
+     "b": [
+      138,
+      376.5
+     ],
+     "za": 62.857,
+     "zb": 62.857,
+     "note": "south side of landing 11"
+    },
+    {
+     "a": [
+      138,
+      376.5
+     ],
+     "b": [
+      48,
+      376.5
+     ],
+     "za": 68.571,
+     "zb": 120,
+     "note": "south side of the upper flight"
+    }
    ]
   }
  ],
@@ -1095,7 +1175,7 @@
     381,
     1.2
    ],
-   "h": 60,
+   "h": 100,
    "z": 0,
    "kind": "gate",
    "note": "parking entrance gate (red line on drawing)"
@@ -1109,7 +1189,7 @@
     3.9,
     447.2
    ],
-   "h": 60,
+   "h": 100,
    "z": 0,
    "kind": "gate",
    "note": "pedestrian gate to stair passage"
