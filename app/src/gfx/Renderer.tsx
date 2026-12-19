@@ -7,9 +7,9 @@ import { BloomEffect, EffectComposer, EffectPass, RenderPass, SMAAEffect, SMAAPr
 import { N8AOPostPass } from 'n8ao';
 import { setTextureAnisotropy } from '../materials';
 import { strongGpu, TIERS, useGfx, type Tier } from './store';
+import { governorStep } from './governor';
 import { loading } from './loading';
 
-const ORDER: Tier[] = ['low', 'medium', 'high'];
 const BLOOM = { day: { threshold: 3.2, intensity: 0.35 }, evening: { threshold: 0.75, intensity: 0.55 }, night: { threshold: 0.6, intensity: 0.6 } };
 
 export const gfxStats = { fps: 60, calls: 0, triangles: 0 };
@@ -106,11 +106,8 @@ export function Renderer() {
     gfxStats.fps = fps;
     const g = useGfx.getState();
     if (g.quality !== 'auto') return;
-    const i = ORDER.indexOf(g.tier);
-    // below ~50 fps for two windows in a row (or one really bad window) → one tier down, and don't come back to it
-    a.bad = fps < 50 ? a.bad + 1 : 0;
-    if (i > 0 && (a.bad >= 2 || fps < 34)) { a.failed.add(g.tier); a.good = 0; a.bad = 0; g.set({ tier: ORDER[i - 1] }); return; }
-    if (fps > 57 && i < ORDER.length - 1 && !a.failed.has(ORDER[i + 1])) { if (++a.good >= 6) { a.good = 0; g.set({ tier: ORDER[i + 1] }); } } else a.good = 0;
+    const next = governorStep(a, g.tier, fps);
+    if (next) g.set({ tier: next });
   }, 1);
 
   return null;
