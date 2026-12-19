@@ -1,0 +1,825 @@
+{
+ "source": "drawings/plan.pdf text layer (PyMuPDF), parsed by checker/extract_tags.py, then hand-checked",
+ "conventions": "inches; door tags: sill 0, head = height; tag text format WIDTHxHEIGHT; pt = centre of size text in PDF points (y down) on that floor's page",
+ "statement": {
+  "windowAreaSqft": 429,
+  "slidingDoorSqft": 84,
+  "windowPercentage": 12.67
+ },
+ "tableWindowAreaSqft": 419.0,
+ "tableSlidingSqft": 84.0,
+ "notes": [
+  "One tag annotation may describe more than one physical opening; counts here are tag annotations, not openings.",
+  "Sum of tagged window+ventilator areas (one opening per tag) = 419 sqft vs statement 429 sqft: ~10 sqft (2.3%) unexplained - probably an untagged/duplicated window.",
+  "Standard door sizes when a door has no tag on its page: MD 4'0\"x8'0\", RD 3'0\"x7'0\", TD/UD 2'6\"x7'0\", SD 6'0\"x7'0\"."
+ ],
+ "standardDoors": {
+  "MD": [
+   48,
+   96
+  ],
+  "RD": [
+   36,
+   84
+  ],
+  "TD": [
+   30,
+   84
+  ],
+  "UD": [
+   30,
+   84
+  ],
+  "SD": [
+   72,
+   84
+  ]
+ },
+ "items": [
+  {
+   "page": 1,
+   "floor": "ground",
+   "tag": "UD",
+   "width": 30,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "door",
+   "text": "2'6\"x 7'0\"",
+   "pt": [
+    456.3,
+    365.7
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "G-UD-1"
+  },
+  {
+   "page": 1,
+   "floor": "ground",
+   "tag": "W",
+   "width": 12,
+   "height": 60,
+   "sill": 24,
+   "head": 84,
+   "kind": "window",
+   "text": "1'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+   "pt": [
+    575.1,
+    257.6
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [
+    "hand-checked: tag really reads W 1'0\"X5'0\" (store room, 12\" wide) - verified on render"
+   ],
+   "id": "G-W-2"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "MD",
+   "width": 48,
+   "height": 96,
+   "sill": 0,
+   "head": 96,
+   "kind": "door",
+   "text": "4'0\"x 8'0\"",
+   "pt": [
+    214.6,
+    607.0
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "F-MD-3"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "BW",
+   "width": 72,
+   "height": 60,
+   "sill": 24,
+   "head": 84,
+   "kind": "window",
+   "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+   "pt": [
+    118.4,
+    726.5
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "F-BW-4"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "TD",
+   "width": 30,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "door",
+   "text": "2'6\"x 7'0\"",
+   "pt": [
+    348.1,
+    724.5
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "F-TD-5"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "RD",
+   "width": 36,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "door",
+   "text": "3'0\"x 7'0\"",
+   "pt": [
+    323.9,
+    669.1
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "F-RD-6"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "UD",
+   "width": 30,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "door",
+   "text": "2'6\"x 7'0\"",
+   "pt": [
+    458.9,
+    626.8
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "F-UD-7"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "W",
+   "width": 24,
+   "height": 48,
+   "sill": 36,
+   "head": 84,
+   "kind": "window",
+   "text": "2'0\"X4'0\" SILL @3'0\" / LINTEL @7'0\"",
+   "pt": [
+    316.3,
+    837.0
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "F-W-8"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "V",
+   "width": 30,
+   "height": 24,
+   "sill": 60,
+   "head": 84,
+   "kind": "ventilator",
+   "text": "2'6\"X2'0\" SILL @5'0\" / LINTEL @7'0\"",
+   "pt": [
+    393.2,
+    838.4
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "F-V-9"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "KW",
+   "width": 72,
+   "height": 24,
+   "sill": 42,
+   "head": 66,
+   "kind": "window",
+   "text": "KW 6'0\"X2'0\" SILL @3'6\" / LINTEL @5'6\"",
+   "pt": [
+    504.6,
+    839.1
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "F-KW-10"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "W1",
+   "width": 138,
+   "height": 24,
+   "sill": 96,
+   "head": 120,
+   "kind": "window",
+   "text": "11'6\"X2'0\" SILL @8'0\" / LINTEL @BB",
+   "pt": [
+    195.7,
+    440.4
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [
+    "lintel 'BB' not numeric -> head = sill + height",
+    "hand-checked: 'LINTEL @BB' = beam bottom; head taken as sill+height = 10'0\" (consistent with tag)"
+   ],
+   "id": "F-W1-11"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "W2",
+   "width": 48,
+   "height": 60,
+   "sill": 24,
+   "head": 84,
+   "kind": "window",
+   "text": "4'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+   "pt": [
+    474.8,
+    263.5
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "F-W2-12"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "W4",
+   "width": 24,
+   "height": 60,
+   "sill": 24,
+   "head": 84,
+   "kind": "window",
+   "text": "W4 2'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+   "pt": [
+    196.3,
+    528.7
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "F-W4-13"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "W1",
+   "width": 72,
+   "height": 60,
+   "sill": 24,
+   "head": 84,
+   "kind": "window",
+   "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+   "pt": [
+    293.1,
+    365.5
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "F-W1-14"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "W4",
+   "width": 24,
+   "height": 60,
+   "sill": 90,
+   "head": 150,
+   "kind": "window",
+   "text": "W4 2'0\"X5'0\" SILL @7'6\" / LINTEL @",
+   "pt": [
+    612.8,
+    536.6
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [
+    "lintel '' not numeric -> head = sill + height",
+    "hand-checked: staircase window, LINTEL value blank in drawing; sill+height exceeds the storey height -> window crosses into next storey (stair landing); checker compares width & sill exactly, head = sill+5'0\""
+   ],
+   "id": "F-W4-15"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "W4",
+   "width": 24,
+   "height": 60,
+   "sill": 78,
+   "head": 138,
+   "kind": "window",
+   "text": "W4 2'0\"X5'0\" SILL @6'6\" / LINTEL @",
+   "pt": [
+    612.8,
+    470.6
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [
+    "lintel '' not numeric -> head = sill + height",
+    "hand-checked: staircase window, LINTEL value blank in drawing; sill+height exceeds the storey height -> window crosses into next storey (stair landing); checker compares width & sill exactly, head = sill+5'0\""
+   ],
+   "id": "F-W4-16"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "W4",
+   "width": 24,
+   "height": 60,
+   "sill": 60,
+   "head": 120,
+   "kind": "window",
+   "text": "W4 2'0\"X5'0\" SILL @5'0\" / LINTEL @",
+   "pt": [
+    612.8,
+    405.6
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [
+    "lintel '' not numeric -> head = sill + height"
+   ],
+   "id": "F-W4-17"
+  },
+  {
+   "page": 2,
+   "floor": "first",
+   "tag": "W4",
+   "width": 24,
+   "height": 60,
+   "sill": 36,
+   "head": 96,
+   "kind": "window",
+   "text": "W4 2'0\"X5'0\" SILL @3'0\" / LINTEL @",
+   "pt": [
+    612.2,
+    337.7
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [
+    "lintel '' not numeric -> head = sill + height"
+   ],
+   "id": "F-W4-18"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "BW",
+   "width": 72,
+   "height": 60,
+   "sill": 24,
+   "head": 84,
+   "kind": "window",
+   "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+   "pt": [
+    112.7,
+    722.8
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-BW-19"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "RD",
+   "width": 36,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "door",
+   "text": "3'0\"x 7'0\"",
+   "pt": [
+    313.7,
+    555.3
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-RD-20"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "SD",
+   "width": 72,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "sliding",
+   "text": "SD 6'0\"X7'0\" SILL @0'0\" / LINTEL @7'0\"",
+   "pt": [
+    534.4,
+    751.9
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-SD-21"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "TD",
+   "width": 30,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "door",
+   "text": "2'6\"x 7'0\"",
+   "pt": [
+    354.2,
+    753.8
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-TD-22"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "TD",
+   "width": 30,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "door",
+   "text": "2'6\"x 7'0\"",
+   "pt": [
+    239.0,
+    340.1
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-TD-23"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "SD",
+   "width": 72,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "sliding",
+   "text": "SD 6'0\"X7'0\" SILL @0'0\" / LINTEL @7'0\"",
+   "pt": [
+    158.5,
+    458.2
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-SD-24"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "RD",
+   "width": 36,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "door",
+   "text": "3'0\"x 7'0\"",
+   "pt": [
+    174.8,
+    646.5
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-RD-25"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "W",
+   "width": 24,
+   "height": 48,
+   "sill": 36,
+   "head": 84,
+   "kind": "window",
+   "text": "2'0\"X4'0\" SILL @3'0\" / LINTEL @7'0\"",
+   "pt": [
+    328.6,
+    833.5
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-W-26"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "V",
+   "width": 30,
+   "height": 24,
+   "sill": 60,
+   "head": 84,
+   "kind": "ventilator",
+   "text": "2'6\"X2'0\" SILL @5'0\" / LINTEL @7'0\"",
+   "pt": [
+    408.1,
+    835.0
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-V-27"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "V",
+   "width": 30,
+   "height": 24,
+   "sill": 60,
+   "head": 84,
+   "kind": "ventilator",
+   "text": "2'6\"X2'0\" SILL @5'0\" / LINTEL @7'0\"",
+   "pt": [
+    106.7,
+    301.0
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-V-28"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "W1",
+   "width": 72,
+   "height": 60,
+   "sill": 24,
+   "head": 84,
+   "kind": "window",
+   "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+   "pt": [
+    490.7,
+    260.1
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-W1-29"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "W2",
+   "width": 48,
+   "height": 60,
+   "sill": 24,
+   "head": 84,
+   "kind": "window",
+   "text": "4'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+   "pt": [
+    154.5,
+    594.5
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-W2-30"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "W1",
+   "width": 72,
+   "height": 60,
+   "sill": 24,
+   "head": 84,
+   "kind": "window",
+   "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+   "pt": [
+    607.4,
+    671.5
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "S-W1-31"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "W4",
+   "width": 24,
+   "height": 60,
+   "sill": 90,
+   "head": 150,
+   "kind": "window",
+   "text": "W4 2'0\"X5'0\" SILL @7'6\" / LINTEL @",
+   "pt": [
+    608.4,
+    578.8
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [
+    "lintel '' not numeric -> head = sill + height",
+    "hand-checked: staircase window, LINTEL value blank in drawing; sill+height exceeds the storey height -> window crosses into next storey (stair landing); checker compares width & sill exactly, head = sill+5'0\""
+   ],
+   "id": "S-W4-32"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "W4",
+   "width": 24,
+   "height": 60,
+   "sill": 78,
+   "head": 138,
+   "kind": "window",
+   "text": "W4 2'0\"X5'0\" SILL @6'6\" / LINTEL @",
+   "pt": [
+    608.4,
+    512.6
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [
+    "lintel '' not numeric -> head = sill + height",
+    "hand-checked: staircase window, LINTEL value blank in drawing; sill+height exceeds the storey height -> window crosses into next storey (stair landing); checker compares width & sill exactly, head = sill+5'0\""
+   ],
+   "id": "S-W4-33"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "W4",
+   "width": 24,
+   "height": 60,
+   "sill": 60,
+   "head": 120,
+   "kind": "window",
+   "text": "W4 2'0\"X5'0\" SILL @5'0\" / LINTEL @",
+   "pt": [
+    608.4,
+    447.5
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [
+    "lintel '' not numeric -> head = sill + height"
+   ],
+   "id": "S-W4-34"
+  },
+  {
+   "page": 3,
+   "floor": "second",
+   "tag": "W4",
+   "width": 24,
+   "height": 60,
+   "sill": 36,
+   "head": 96,
+   "kind": "window",
+   "text": "W4 2'0\"X5'0\" SILL @3'0\" / LINTEL @",
+   "pt": [
+    607.8,
+    379.4
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [
+    "lintel '' not numeric -> head = sill + height"
+   ],
+   "id": "S-W4-35"
+  },
+  {
+   "page": 4,
+   "floor": "terrace",
+   "tag": "BW",
+   "width": 72,
+   "height": 60,
+   "sill": 24,
+   "head": 84,
+   "kind": "window",
+   "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+   "pt": [
+    119.3,
+    719.7
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "T-BW-36"
+  },
+  {
+   "page": 4,
+   "floor": "terrace",
+   "tag": "UD",
+   "width": 30,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "door",
+   "text": "2'6\"x 7'0\"",
+   "pt": [
+    354.8,
+    536.5
+   ],
+   "rotated": true,
+   "reversedText": false,
+   "notes": [],
+   "id": "T-UD-37"
+  },
+  {
+   "page": 4,
+   "floor": "terrace",
+   "tag": "RD",
+   "width": 36,
+   "height": 84,
+   "sill": 0,
+   "head": 84,
+   "kind": "door",
+   "text": "3'0\"x 7'0\"",
+   "pt": [
+    180.9,
+    643.9
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "T-RD-38"
+  },
+  {
+   "page": 4,
+   "floor": "terrace",
+   "tag": "W",
+   "width": 24,
+   "height": 48,
+   "sill": 36,
+   "head": 84,
+   "kind": "window",
+   "text": "2'0\"X4'0\" SILL @3'0\" / LINTEL @7'0\"",
+   "pt": [
+    333.1,
+    828.3
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "T-W-39"
+  },
+  {
+   "page": 4,
+   "floor": "terrace",
+   "tag": "W1",
+   "width": 72,
+   "height": 60,
+   "sill": 24,
+   "head": 84,
+   "kind": "window",
+   "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+   "pt": [
+    494.0,
+    261.0
+   ],
+   "rotated": false,
+   "reversedText": false,
+   "notes": [],
+   "id": "T-W1-40"
+  }
+ ]
+}

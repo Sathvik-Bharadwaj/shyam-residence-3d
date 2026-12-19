@@ -1,0 +1,986 @@
+{
+ "id": "terrace",
+ "name": "Terrace Floor",
+ "page": 4,
+ "elevation": 372,
+ "height": 120,
+ "slabThickness": 5,
+ "registration": {
+  "inPerPt": 0.8,
+  "originPt": [
+   123.8,
+   839.76
+  ],
+  "notes": "x_in=(px-123.8)*0.8, y_in=(839.76-py)*0.8. 34'-5\" ticks at px 123.8/639.8 (516pt=413in -> 0.8004); 39'-7\" ticks (slanted dim) py 246.12/839.76 (593.64pt=475in -> 0.8002); checked vs 12'5\" (186.24pt=149.0in), 12'0\" (180pt=144in), lift 5' (75pt=60in), 5'10\" (87.48pt=70.0in). Scale taken as exactly 0.8 in/pt."
+ },
+ "walls": [
+  {
+   "id": "w1",
+   "a": [
+    174,
+    451
+   ],
+   "b": [
+    250,
+    451
+   ],
+   "t": 8,
+   "kind": "external"
+  },
+  {
+   "id": "w2",
+   "a": [
+    250,
+    452
+   ],
+   "b": [
+    382,
+    452
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w3",
+   "a": [
+    379,
+    214
+   ],
+   "b": [
+    379,
+    455
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w4",
+   "a": [
+    174,
+    217
+   ],
+   "b": [
+    382,
+    217
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w5",
+   "a": [
+    177,
+    214
+   ],
+   "b": [
+    177,
+    369
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w6",
+   "a": [
+    178,
+    369
+   ],
+   "b": [
+    178,
+    455
+   ],
+   "t": 8,
+   "kind": "external"
+  },
+  {
+   "id": "w7",
+   "a": [
+    174,
+    373
+   ],
+   "b": [
+    250,
+    373
+   ],
+   "t": 8,
+   "kind": "internal"
+  },
+  {
+   "id": "w8",
+   "a": [
+    246,
+    369
+   ],
+   "b": [
+    246,
+    451
+   ],
+   "t": 8,
+   "kind": "internal"
+  },
+  {
+   "id": "w9",
+   "a": [
+    18.5,
+    15
+   ],
+   "b": [
+    179.5,
+    15
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w10",
+   "a": [
+    176.5,
+    12
+   ],
+   "b": [
+    176.5,
+    168
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w11",
+   "a": [
+    18.5,
+    165
+   ],
+   "b": [
+    179.5,
+    165
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w12",
+   "a": [
+    21.5,
+    12
+   ],
+   "b": [
+    21.5,
+    54
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w13",
+   "a": [
+    21.5,
+    126
+   ],
+   "b": [
+    21.5,
+    168
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w14",
+   "a": [
+    5.75,
+    51
+   ],
+   "b": [
+    24.5,
+    51
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w15",
+   "a": [
+    5.75,
+    129
+   ],
+   "b": [
+    24.5,
+    129
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w16",
+   "a": [
+    8.75,
+    48
+   ],
+   "b": [
+    8.75,
+    132
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "p1",
+   "a": [
+    0,
+    453
+   ],
+   "b": [
+    174,
+    453
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 42
+  },
+  {
+   "id": "p2",
+   "a": [
+    2,
+    216
+   ],
+   "b": [
+    2,
+    455
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 42
+  },
+  {
+   "id": "p3",
+   "a": [
+    0,
+    218
+   ],
+   "b": [
+    22.5,
+    218
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 42
+  },
+  {
+   "id": "p4",
+   "a": [
+    20.5,
+    168
+   ],
+   "b": [
+    20.5,
+    220
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 42
+  },
+  {
+   "id": "p5",
+   "a": [
+    179.5,
+    14
+   ],
+   "b": [
+    277.5,
+    14
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 42
+  },
+  {
+   "id": "p6",
+   "a": [
+    275.5,
+    0
+   ],
+   "b": [
+    275.5,
+    16
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 42
+  },
+  {
+   "id": "p7",
+   "a": [
+    273.5,
+    2
+   ],
+   "b": [
+    382,
+    2
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 42
+  },
+  {
+   "id": "p8",
+   "a": [
+    380,
+    0
+   ],
+   "b": [
+    380,
+    214
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 42
+  }
+ ],
+ "columns": [
+  {
+   "id": "c1",
+   "x": 12.25,
+   "y": 451,
+   "w": 18.0,
+   "d": 8.0,
+   "h": 42
+  },
+  {
+   "id": "c2",
+   "x": 183,
+   "y": 451,
+   "w": 18.0,
+   "d": 8.0
+  },
+  {
+   "id": "c3",
+   "x": 178,
+   "y": 386,
+   "w": 8.0,
+   "d": 18.0
+  },
+  {
+   "id": "c4",
+   "x": 246,
+   "y": 386,
+   "w": 8.0,
+   "d": 18.0
+  },
+  {
+   "id": "c5",
+   "x": 378,
+   "y": 382,
+   "w": 8.0,
+   "d": 18.0
+  },
+  {
+   "id": "c6",
+   "x": 7.25,
+   "y": 376,
+   "w": 8.0,
+   "d": 18.0,
+   "h": 42
+  },
+  {
+   "id": "c7",
+   "x": 178,
+   "y": 223,
+   "w": 8.0,
+   "d": 18.0
+  },
+  {
+   "id": "c8",
+   "x": 373,
+   "y": 218,
+   "w": 18.0,
+   "d": 8.0
+  },
+  {
+   "id": "c9",
+   "x": 16.5,
+   "y": 164,
+   "w": 24.0,
+   "d": 8.0
+  },
+  {
+   "id": "c10",
+   "x": 173,
+   "y": 164,
+   "w": 18.0,
+   "d": 8.0
+  },
+  {
+   "id": "c11",
+   "x": 378,
+   "y": 159,
+   "w": 8.0,
+   "d": 18.0,
+   "h": 42
+  },
+  {
+   "id": "c12",
+   "x": 22.5,
+   "y": 21,
+   "w": 8.0,
+   "d": 18.0
+  },
+  {
+   "id": "c13",
+   "x": 378,
+   "y": 21,
+   "w": 8.0,
+   "d": 18.0,
+   "h": 42
+  },
+  {
+   "id": "c14",
+   "x": 183,
+   "y": 16,
+   "w": 18.0,
+   "d": 8.0
+  }
+ ],
+ "openings": [
+  {
+   "id": "o1",
+   "wall": "w2",
+   "type": "window",
+   "tag": "W1",
+   "at": 36,
+   "width": 72,
+   "sill": 24,
+   "head": 84
+  },
+  {
+   "id": "o2",
+   "wall": "w3",
+   "type": "window",
+   "at": 18,
+   "width": 24,
+   "sill": 36,
+   "head": 96,
+   "note": "untagged on drawing (was W4?)"
+  },
+  {
+   "id": "o3",
+   "wall": "w3",
+   "type": "window",
+   "at": 63,
+   "width": 24,
+   "sill": 36,
+   "head": 96,
+   "note": "untagged on drawing (was W4?)"
+  },
+  {
+   "id": "o4",
+   "wall": "w3",
+   "type": "window",
+   "at": 107,
+   "width": 24,
+   "sill": 36,
+   "head": 96,
+   "note": "untagged on drawing (was W4?)"
+  },
+  {
+   "id": "o5",
+   "wall": "w3",
+   "type": "window",
+   "at": 151,
+   "width": 24,
+   "sill": 36,
+   "head": 96,
+   "note": "untagged on drawing (was W4?)"
+  },
+  {
+   "id": "o6",
+   "wall": "w5",
+   "type": "door",
+   "tag": "UD",
+   "at": 33,
+   "width": 30,
+   "sill": 0,
+   "head": 84,
+   "swing": "in-right"
+  },
+  {
+   "id": "o7",
+   "wall": "w7",
+   "type": "door",
+   "at": 38,
+   "width": 36,
+   "sill": 0,
+   "head": 84,
+   "swing": "sliding",
+   "note": "untagged on drawing (was LIFT DOOR)"
+  },
+  {
+   "id": "o8",
+   "wall": "w9",
+   "type": "window",
+   "tag": "W",
+   "at": 143,
+   "width": 24,
+   "sill": 36,
+   "head": 84
+  },
+  {
+   "id": "o9",
+   "wall": "w11",
+   "type": "door",
+   "tag": "RD",
+   "at": 28,
+   "width": 36,
+   "sill": 0,
+   "head": 84,
+   "swing": "in-right"
+  },
+  {
+   "id": "o10",
+   "wall": "w16",
+   "type": "window",
+   "tag": "BW",
+   "at": 42,
+   "width": 72,
+   "sill": 24,
+   "head": 84
+  }
+ ],
+ "rooms": [
+  {
+   "id": "r1",
+   "name": "MULTIPURPOSE ROOM",
+   "label": "12'5\"X12'0\"",
+   "labelDims": [
+    149,
+    144
+   ],
+   "poly": [
+    [
+     24.5,
+     18
+    ],
+    [
+     173.5,
+     18
+    ],
+    [
+     173.5,
+     162
+    ],
+    [
+     24.5,
+     162
+    ]
+   ],
+   "floor": "tile"
+  },
+  {
+   "id": "r1b",
+   "name": "SEATER WINDOW BAY",
+   "label": null,
+   "labelDims": null,
+   "poly": [
+    [
+     11.75,
+     54
+    ],
+    [
+     24.5,
+     54
+    ],
+    [
+     24.5,
+     126
+    ],
+    [
+     11.75,
+     126
+    ]
+   ],
+   "floor": "wood"
+  },
+  {
+   "id": "r2",
+   "name": "LIFT",
+   "label": "5'0\"X5'10\"",
+   "labelDims": [
+    60,
+    70
+   ],
+   "poly": [
+    [
+     182,
+     377
+    ],
+    [
+     242,
+     377
+    ],
+    [
+     242,
+     447
+    ],
+    [
+     182,
+     447
+    ]
+   ],
+   "floor": "tile"
+  },
+  {
+   "id": "r3",
+   "name": "STAIR HEAD ROOM",
+   "label": null,
+   "labelDims": null,
+   "poly": [
+    [
+     180,
+     220
+    ],
+    [
+     376,
+     220
+    ],
+    [
+     376,
+     449
+    ],
+    [
+     250,
+     449
+    ],
+    [
+     250,
+     369
+    ],
+    [
+     180,
+     369
+    ]
+   ],
+   "floor": "stone"
+  },
+  {
+   "id": "r4",
+   "name": "OPEN TERRACE",
+   "label": null,
+   "labelDims": null,
+   "poly": [
+    [
+     22.5,
+     168
+    ],
+    [
+     179.5,
+     168
+    ],
+    [
+     179.5,
+     214
+    ],
+    [
+     174,
+     214
+    ],
+    [
+     174,
+     451
+    ],
+    [
+     4,
+     451
+    ],
+    [
+     4,
+     220
+    ],
+    [
+     22.5,
+     220
+    ]
+   ],
+   "floor": "terrace"
+  },
+  {
+   "id": "r5",
+   "name": "OPEN TERRACE",
+   "label": null,
+   "labelDims": null,
+   "poly": [
+    [
+     179.5,
+     16
+    ],
+    [
+     277.5,
+     16
+    ],
+    [
+     277.5,
+     4
+    ],
+    [
+     378,
+     4
+    ],
+    [
+     378,
+     214
+    ],
+    [
+     179.5,
+     214
+    ]
+   ],
+   "floor": "terrace"
+  }
+ ],
+ "slab": {
+  "poly": [
+   [
+    0,
+    0
+   ],
+   [
+    413,
+    0
+   ],
+   [
+    413,
+    475
+   ],
+   [
+    0,
+    475
+   ]
+  ],
+  "holes": [
+   [
+    [
+     279,
+     220
+    ],
+    [
+     376,
+     220
+    ],
+    [
+     376,
+     377
+    ],
+    [
+     299,
+     377
+    ],
+    [
+     299,
+     341
+    ],
+    [
+     279,
+     341
+    ]
+   ],
+   [
+    [
+     182,
+     377
+    ],
+    [
+     242,
+     377
+    ],
+    [
+     242,
+     447
+    ],
+    [
+     182,
+     447
+    ]
+   ]
+  ]
+ },
+ "roof": [
+  {
+   "id": "roof_core",
+   "poly": [
+    [
+     174,
+     214
+    ],
+    [
+     382,
+     214
+    ],
+    [
+     382,
+     455
+    ],
+    [
+     174,
+     455
+    ]
+   ],
+   "z": 120,
+   "thickness": 5,
+   "holes": [
+    [
+     [
+      279,
+      256
+     ],
+     [
+      339,
+      256
+     ],
+     [
+      339,
+      341
+     ],
+     [
+      279,
+      341
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "roof_mpr",
+   "poly": [
+    [
+     18.5,
+     12
+    ],
+    [
+     179.5,
+     12
+    ],
+    [
+     179.5,
+     168
+    ],
+    [
+     18.5,
+     168
+    ],
+    [
+     18.5,
+     132
+    ],
+    [
+     5.75,
+     132
+    ],
+    [
+     5.75,
+     48
+    ],
+    [
+     18.5,
+     48
+    ]
+   ],
+   "z": 120,
+   "thickness": 5,
+   "holes": []
+  }
+ ],
+ "skylight": {
+  "poly": [
+   [
+    279,
+    256
+   ],
+   [
+    339,
+    256
+   ],
+   [
+    339,
+    341
+   ],
+   [
+    279,
+    341
+   ]
+  ],
+  "note": "SKY LIGHT ABOVE over stair well; modelled as hole in roof_core"
+ },
+ "stairs": [],
+ "lift": {
+  "poly": [
+   [
+    182,
+    377
+   ],
+   [
+    242,
+    377
+   ],
+   [
+    242,
+    447
+   ],
+   [
+    182,
+    447
+   ]
+  ]
+ },
+ "railings": [],
+ "furniture": [],
+ "labels": [
+  {
+   "text": "OPEN TERRACE",
+   "x": 93.25,
+   "y": 328.0
+  },
+  {
+   "text": "OPEN TERRACE",
+   "x": 281.0,
+   "y": 118.75
+  },
+  {
+   "text": "MULTIPURPOSE ROOM",
+   "x": 103.0,
+   "y": 88.5
+  },
+  {
+   "text": "LIFT",
+   "x": 211.75,
+   "y": 418.25
+  },
+  {
+   "text": "SKY LIGHT ABOVE",
+   "x": 308.75,
+   "y": 299.25
+  },
+  {
+   "text": "SEATER WINDOW",
+   "x": 18.25,
+   "y": 89.0
+  }
+ ],
+ "assumptions": [
+  "Slab/elevations per SPEC: elevation 372, height 120, slabThickness 5 (assumed).",
+  "Scale 0.8 in/pt (verified on 6 written dims, all within 0.2%).",
+  "Parapet height 42\" (3'6\") assumed; parapet thickness 4\" as drawn (double line 5.04pt = 4.0in), not 6\".",
+  "Roof slab of enclosed rooms (stair head room + lift, multipurpose room incl. seater bay) at z=120 above TF, 5\" thick; top = 497 abs. Skylight = stair-well box 60\"x85\" (x279-339, y256-341) left as a hole in roof_core.",
+  "Terrace floor slab covers the full 413x475 outline (hatched band beyond parapets = slab ledge/projection, no parapet on it), with holes for the stair void (whole SF->TF flight footprint except the TF arrival landing west of x=279) and the lift shaft.",
+  "No stair on this level: flight 1-21 shown on sheet is the SF->TF flight (in second.json); nothing rises above TF.",
+  "East stair-room windows (4 nos, 24\" wide, drawn blue, untagged on this sheet): assumed W4 2'0\"X5'0\" with sill 3'0\" / head 8'0\" (sheet 3 tags W4 at the same positions with stepped sills 3'0\",5'0\",6'6\",7'6\").",
+  "Lift walls drawn 8\" (9.96pt) and kept 8\"; lift continues to TF (lift headroom/machine room) under roof_core. Lift door 36\" wide (opening in drawn wall) x 7'0\" assumed, sliding.",
+  "All door heads 84\" (7'0\" per tags); UD swings into stair room hinged at south jamb, RD swings into MPR hinged at west jamb (in-right = hinge on right seen from outside).",
+  "Seater bay: cheeks 6\" at y48-54 and y126-132 projecting to x=5.75; BW window 6'0\"X5'0\" sill 2'0\" lintel 7'0\" in bay front wall; bay full storey height with roof.",
+  "Window W (MPR south) 2'0\"X4'0\" sill 3'0\" lintel 7'0\" placed flush against inner east face (x149.5-173.5) as drawn.",
+  "Columns = gray 0.5 filled rects, sizes as measured (8\"x18\" approx), rounded to 0.25\".",
+  "Columns standing in the open terrace are shown as stubs to parapet height (42\"); the drawing marks them but gives no height."
+ ],
+ "discrepancies": [
+  "Drawing outline is a skewed quadrilateral (magenta): west edge runs x=1.2..6.5in, east edge x=405.5..412.8in over the height; model uses rectangle 0..413 x 0..475 per SPEC. West parapet put on x=0..4 (drawn inner face 4.2in at north, 7.6in at south).",
+  "2'-7\" written from core east face to skewed outline: measured face x=381.5, snapped to 382 (=413-31).",
+  "MPR east wall outer face (179.5) and stair core west wall outer face (174) are 0.5in/5.5in different lines as drawn (MPR clear 149 forces x=24.5..173.5).",
+  "MPR south outer face measured 12.14, snapped 12; clear 18..162 (measured 18.14..162.14).",
+  "The two OPEN TERRACE areas are connected by the strip y168-214 between MPR and stair core (one continuous terrace); modelled as two room polys split at x=179.5."
+ ]
+}

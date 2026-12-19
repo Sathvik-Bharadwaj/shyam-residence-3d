@@ -1,0 +1,7 @@
+node_modules/
+dist/
+drawings/
+*.png
+!app/public/**/*.png
+.DS_Store
+__pycache__/

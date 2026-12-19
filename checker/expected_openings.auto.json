@@ -1,0 +1,740 @@
+[
+ {
+  "page": 1,
+  "floor": "ground",
+  "tag": "UD",
+  "width": 30,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "door",
+  "text": "2'6\"x 7'0\"",
+  "pt": [
+   456.3,
+   365.7
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 1,
+  "floor": "ground",
+  "tag": "W",
+  "width": 12,
+  "height": 60,
+  "sill": 24,
+  "head": 84,
+  "kind": "window",
+  "text": "1'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+  "pt": [
+   575.1,
+   257.6
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "MD",
+  "width": 48,
+  "height": 96,
+  "sill": 0,
+  "head": 96,
+  "kind": "door",
+  "text": "4'0\"x 8'0\"",
+  "pt": [
+   214.6,
+   607.0
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "BW",
+  "width": 72,
+  "height": 60,
+  "sill": 24,
+  "head": 84,
+  "kind": "window",
+  "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+  "pt": [
+   118.4,
+   726.5
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "TD",
+  "width": 30,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "door",
+  "text": "2'6\"x 7'0\"",
+  "pt": [
+   348.1,
+   724.5
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "RD",
+  "width": 36,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "door",
+  "text": "3'0\"x 7'0\"",
+  "pt": [
+   323.9,
+   669.1
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "UD",
+  "width": 30,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "door",
+  "text": "2'6\"x 7'0\"",
+  "pt": [
+   458.9,
+   626.8
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "W",
+  "width": 24,
+  "height": 48,
+  "sill": 36,
+  "head": 84,
+  "kind": "window",
+  "text": "2'0\"X4'0\" SILL @3'0\" / LINTEL @7'0\"",
+  "pt": [
+   316.3,
+   837.0
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "V",
+  "width": 30,
+  "height": 24,
+  "sill": 60,
+  "head": 84,
+  "kind": "ventilator",
+  "text": "2'6\"X2'0\" SILL @5'0\" / LINTEL @7'0\"",
+  "pt": [
+   393.2,
+   838.4
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "KW",
+  "width": 72,
+  "height": 24,
+  "sill": 42,
+  "head": 66,
+  "kind": "window",
+  "text": "KW 6'0\"X2'0\" SILL @3'6\" / LINTEL @5'6\"",
+  "pt": [
+   504.6,
+   839.1
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "W1",
+  "width": 138,
+  "height": 24,
+  "sill": 96,
+  "head": 120,
+  "kind": "window",
+  "text": "11'6\"X2'0\" SILL @8'0\" / LINTEL @BB",
+  "pt": [
+   195.7,
+   440.4
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": [
+   "lintel 'BB' not numeric -> head = sill + height"
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "W2",
+  "width": 48,
+  "height": 60,
+  "sill": 24,
+  "head": 84,
+  "kind": "window",
+  "text": "4'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+  "pt": [
+   474.8,
+   263.5
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "W4",
+  "width": 24,
+  "height": 60,
+  "sill": 24,
+  "head": 84,
+  "kind": "window",
+  "text": "W4 2'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+  "pt": [
+   196.3,
+   528.7
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "W1",
+  "width": 72,
+  "height": 60,
+  "sill": 24,
+  "head": 84,
+  "kind": "window",
+  "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+  "pt": [
+   293.1,
+   365.5
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "W4",
+  "width": 24,
+  "height": 60,
+  "sill": 90,
+  "head": 150,
+  "kind": "window",
+  "text": "W4 2'0\"X5'0\" SILL @7'6\" / LINTEL @",
+  "pt": [
+   612.8,
+   536.6
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": [
+   "lintel '' not numeric -> head = sill + height"
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "W4",
+  "width": 24,
+  "height": 60,
+  "sill": 78,
+  "head": 138,
+  "kind": "window",
+  "text": "W4 2'0\"X5'0\" SILL @6'6\" / LINTEL @",
+  "pt": [
+   612.8,
+   470.6
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": [
+   "lintel '' not numeric -> head = sill + height"
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "W4",
+  "width": 24,
+  "height": 60,
+  "sill": 60,
+  "head": 120,
+  "kind": "window",
+  "text": "W4 2'0\"X5'0\" SILL @5'0\" / LINTEL @",
+  "pt": [
+   612.8,
+   405.6
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": [
+   "lintel '' not numeric -> head = sill + height"
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "tag": "W4",
+  "width": 24,
+  "height": 60,
+  "sill": 36,
+  "head": 96,
+  "kind": "window",
+  "text": "W4 2'0\"X5'0\" SILL @3'0\" / LINTEL @",
+  "pt": [
+   612.2,
+   337.7
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": [
+   "lintel '' not numeric -> head = sill + height"
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "BW",
+  "width": 72,
+  "height": 60,
+  "sill": 24,
+  "head": 84,
+  "kind": "window",
+  "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+  "pt": [
+   112.7,
+   722.8
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "RD",
+  "width": 36,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "door",
+  "text": "3'0\"x 7'0\"",
+  "pt": [
+   313.7,
+   555.3
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "SD",
+  "width": 72,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "sliding",
+  "text": "SD 6'0\"X7'0\" SILL @0'0\" / LINTEL @7'0\"",
+  "pt": [
+   534.4,
+   751.9
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "TD",
+  "width": 30,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "door",
+  "text": "2'6\"x 7'0\"",
+  "pt": [
+   354.2,
+   753.8
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "TD",
+  "width": 30,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "door",
+  "text": "2'6\"x 7'0\"",
+  "pt": [
+   239.0,
+   340.1
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "SD",
+  "width": 72,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "sliding",
+  "text": "SD 6'0\"X7'0\" SILL @0'0\" / LINTEL @7'0\"",
+  "pt": [
+   158.5,
+   458.2
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "RD",
+  "width": 36,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "door",
+  "text": "3'0\"x 7'0\"",
+  "pt": [
+   174.8,
+   646.5
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "W",
+  "width": 24,
+  "height": 48,
+  "sill": 36,
+  "head": 84,
+  "kind": "window",
+  "text": "2'0\"X4'0\" SILL @3'0\" / LINTEL @7'0\"",
+  "pt": [
+   328.6,
+   833.5
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "V",
+  "width": 30,
+  "height": 24,
+  "sill": 60,
+  "head": 84,
+  "kind": "ventilator",
+  "text": "2'6\"X2'0\" SILL @5'0\" / LINTEL @7'0\"",
+  "pt": [
+   408.1,
+   835.0
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "V",
+  "width": 30,
+  "height": 24,
+  "sill": 60,
+  "head": 84,
+  "kind": "ventilator",
+  "text": "2'6\"X2'0\" SILL @5'0\" / LINTEL @7'0\"",
+  "pt": [
+   106.7,
+   301.0
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "W1",
+  "width": 72,
+  "height": 60,
+  "sill": 24,
+  "head": 84,
+  "kind": "window",
+  "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+  "pt": [
+   490.7,
+   260.1
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "W2",
+  "width": 48,
+  "height": 60,
+  "sill": 24,
+  "head": 84,
+  "kind": "window",
+  "text": "4'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+  "pt": [
+   154.5,
+   594.5
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "W1",
+  "width": 72,
+  "height": 60,
+  "sill": 24,
+  "head": 84,
+  "kind": "window",
+  "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+  "pt": [
+   607.4,
+   671.5
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "W4",
+  "width": 24,
+  "height": 60,
+  "sill": 90,
+  "head": 150,
+  "kind": "window",
+  "text": "W4 2'0\"X5'0\" SILL @7'6\" / LINTEL @",
+  "pt": [
+   608.4,
+   578.8
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": [
+   "lintel '' not numeric -> head = sill + height"
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "W4",
+  "width": 24,
+  "height": 60,
+  "sill": 78,
+  "head": 138,
+  "kind": "window",
+  "text": "W4 2'0\"X5'0\" SILL @6'6\" / LINTEL @",
+  "pt": [
+   608.4,
+   512.6
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": [
+   "lintel '' not numeric -> head = sill + height"
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "W4",
+  "width": 24,
+  "height": 60,
+  "sill": 60,
+  "head": 120,
+  "kind": "window",
+  "text": "W4 2'0\"X5'0\" SILL @5'0\" / LINTEL @",
+  "pt": [
+   608.4,
+   447.5
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": [
+   "lintel '' not numeric -> head = sill + height"
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "tag": "W4",
+  "width": 24,
+  "height": 60,
+  "sill": 36,
+  "head": 96,
+  "kind": "window",
+  "text": "W4 2'0\"X5'0\" SILL @3'0\" / LINTEL @",
+  "pt": [
+   607.8,
+   379.4
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": [
+   "lintel '' not numeric -> head = sill + height"
+  ]
+ },
+ {
+  "page": 4,
+  "floor": "terrace",
+  "tag": "BW",
+  "width": 72,
+  "height": 60,
+  "sill": 24,
+  "head": 84,
+  "kind": "window",
+  "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+  "pt": [
+   119.3,
+   719.7
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 4,
+  "floor": "terrace",
+  "tag": "UD",
+  "width": 30,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "door",
+  "text": "2'6\"x 7'0\"",
+  "pt": [
+   354.8,
+   536.5
+  ],
+  "rotated": true,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 4,
+  "floor": "terrace",
+  "tag": "RD",
+  "width": 36,
+  "height": 84,
+  "sill": 0,
+  "head": 84,
+  "kind": "door",
+  "text": "3'0\"x 7'0\"",
+  "pt": [
+   180.9,
+   643.9
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 4,
+  "floor": "terrace",
+  "tag": "W",
+  "width": 24,
+  "height": 48,
+  "sill": 36,
+  "head": 84,
+  "kind": "window",
+  "text": "2'0\"X4'0\" SILL @3'0\" / LINTEL @7'0\"",
+  "pt": [
+   333.1,
+   828.3
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ },
+ {
+  "page": 4,
+  "floor": "terrace",
+  "tag": "W1",
+  "width": 72,
+  "height": 60,
+  "sill": 24,
+  "head": 84,
+  "kind": "window",
+  "text": "6'0\"X5'0\" SILL @2'0\" / LINTEL @7'0\"",
+  "pt": [
+   494.0,
+   261.0
+  ],
+  "rotated": false,
+  "reversedText": false,
+  "notes": []
+ }
+]

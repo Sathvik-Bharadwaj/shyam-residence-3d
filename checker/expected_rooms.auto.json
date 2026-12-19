@@ -1,0 +1,366 @@
+[
+ {
+  "page": 1,
+  "floor": "ground",
+  "name": "SHOP 1",
+  "label": "12'8\"X12'0\"",
+  "dims": [
+   152,
+   144
+  ],
+  "pt": [
+   256.6,
+   531.9
+  ]
+ },
+ {
+  "page": 1,
+  "floor": "ground",
+  "name": "SHOP 2",
+  "label": "12'8\"X12'0\"",
+  "dims": [
+   152,
+   144
+  ],
+  "pt": [
+   256.6,
+   764.7
+  ]
+ },
+ {
+  "page": 1,
+  "floor": "ground",
+  "name": "STORE ROOM",
+  "label": "10'5\"X6'2\"",
+  "dims": [
+   125,
+   74
+  ],
+  "pt": [
+   537.1,
+   327.7
+  ]
+ },
+ {
+  "page": 1,
+  "floor": "ground",
+  "name": "PARKING",
+  "label": "18'6\"X30'9\"",
+  "dims": [
+   222,
+   369
+  ],
+  "pt": [
+   440.9,
+   558.1
+  ]
+ },
+ {
+  "page": 1,
+  "floor": "ground",
+  "name": "LIFT",
+  "label": "5'0\"X5'10\"",
+  "dims": [
+   60,
+   70
+  ],
+  "pt": [
+   401.5,
+   327.5
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "name": "LIFT",
+  "label": "5'0\"X5'10\"",
+  "dims": [
+   60,
+   70
+  ],
+  "pt": [
+   396.3,
+   341.8
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "name": "A.TOILET",
+  "label": "4'6\"X7'6\"",
+  "dims": [
+   54,
+   90
+  ],
+  "pt": [
+   371.0,
+   780.3
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "name": "BEDROOM",
+  "label": "12'0\"X12'0\"",
+  "dims": [
+   144,
+   144
+  ],
+  "pt": [
+   244.7,
+   696.4
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "name": "KITCHEN",
+  "label": "11'11\"X12'0\"",
+  "dims": [
+   143,
+   144
+  ],
+  "pt": [
+   509.7,
+   739.4
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "name": "UTILITY",
+  "label": "11'10\"X4'0\"",
+  "dims": [
+   142,
+   48
+  ],
+  "pt": [
+   527.5,
+   611.4
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "name": "POOJA",
+  "label": "6'0\"X5'8\"",
+  "dims": [
+   72,
+   68
+  ],
+  "pt": [
+   546.0,
+   326.7
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "name": "FOYER",
+  "label": "8'6\"X5'0\"",
+  "dims": [
+   102,
+   60
+  ],
+  "pt": [
+   293.0,
+   604.2
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "name": "PORTICO",
+  "label": "5'0\"X24'9\"",
+  "dims": [
+   60,
+   297
+  ],
+  "pt": [
+   159.9,
+   495.7
+  ]
+ },
+ {
+  "page": 2,
+  "floor": "first",
+  "name": "LIVING",
+  "label": "18'11\"X11'5\"",
+  "dims": [
+   227,
+   137
+  ],
+  "pt": [
+   287.1,
+   505.3
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "name": "LIFT",
+  "label": "5'0\"X5'10\"",
+  "dims": [
+   60,
+   70
+  ],
+  "pt": [
+   391.3,
+   327.1
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "name": "A.TOILET",
+  "label": "8'0\"X5'0\"",
+  "dims": [
+   96,
+   60
+  ],
+  "pt": [
+   403.5,
+   773.8
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "name": "WALK IN",
+  "label": "8'0\"X6'8\"",
+  "dims": [
+   96,
+   80
+  ],
+  "pt": [
+   403.5,
+   709.3
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "name": "BEDROOM",
+  "label": "12'5\"X12'0\"",
+  "dims": [
+   149,
+   144
+  ],
+  "pt": [
+   255.7,
+   738.8
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "name": "BALCONY",
+  "label": "8'0\"X5'0\"",
+  "dims": [
+   96,
+   60
+  ],
+  "pt": [
+   529.9,
+   803.8
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "name": "A.TOILET",
+  "label": "8'0\"X5'0\"",
+  "dims": [
+   96,
+   60
+  ],
+  "pt": [
+   185.5,
+   331.6
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "name": "BALCONY",
+  "label": "3'0\"X13'5\"",
+  "dims": [
+   36,
+   161
+  ],
+  "pt": [
+   145.0,
+   389.4
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "name": "BEDROOM",
+  "label": "10'9\"X13'9\"",
+  "dims": [
+   129,
+   165
+  ],
+  "pt": [
+   238.6,
+   516.1
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "name": "LIVING",
+  "label": "8'0\"X12'10\"",
+  "dims": [
+   96,
+   154
+  ],
+  "pt": [
+   520.8,
+   668.5
+  ]
+ },
+ {
+  "page": 3,
+  "floor": "second",
+  "name": "STUDY",
+  "label": "10'5\"X6'0\"",
+  "dims": [
+   125,
+   72
+  ],
+  "pt": [
+   486.7,
+   326.8
+  ]
+ },
+ {
+  "page": 4,
+  "floor": "terrace",
+  "name": "LIFT",
+  "label": "5'0\"X5'10\"",
+  "dims": [
+   60,
+   70
+  ],
+  "pt": [
+   395.5,
+   327.5
+  ]
+ },
+ {
+  "page": 4,
+  "floor": "terrace",
+  "name": "MULTIPURPOSE ROOM",
+  "label": "12'5\"X12'0\"",
+  "dims": [
+   149,
+   144
+  ],
+  "pt": [
+   256.0,
+   739.5
+  ]
+ }
+]

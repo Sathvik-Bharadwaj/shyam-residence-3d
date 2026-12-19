@@ -1,0 +1,2147 @@
+{
+ "id": "second",
+ "name": "Second Floor",
+ "page": 3,
+ "elevation": 252,
+ "height": 120,
+ "slabThickness": 5,
+ "registration": {
+  "inPerPt": 0.7933,
+  "originPt": [
+   117.2,
+   843.96
+  ],
+  "notes": "x_in=(px-117.2)*0.79329 (34'-5\" ticks px 117.2/637.82 = 520.62pt -> 413in); y_in=(843.96-py)*0.79302 (39'-7\" ticks py 244.98/843.96 = 598.98pt -> 475in). Checked: 1'-8\" N band 25.08pt=19.9in, 2'-7\" E band 39.0pt=30.9in, 12'-5\" 149.1in, 12'-10\" 153.7in, lift 5' 60.06in / 5'-10\" 70.0in, 13'-5\" 161.0in, 8' 96.05in. Coordinates then snapped (see assumptions)."
+ },
+ "walls": [
+  {
+   "id": "w_n1",
+   "a": [
+    1,
+    452
+   ],
+   "b": [
+    174,
+    452
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_n2",
+   "a": [
+    250,
+    452
+   ],
+   "b": [
+    381.5,
+    452
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_e",
+   "a": [
+    378.5,
+    0
+   ],
+   "b": [
+    378.5,
+    455
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_s",
+   "a": [
+    18.5,
+    15
+   ],
+   "b": [
+    279.5,
+    15
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_wt",
+   "a": [
+    4,
+    383
+   ],
+   "b": [
+    4,
+    455
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_wb",
+   "a": [
+    42,
+    216
+   ],
+   "b": [
+    42,
+    389
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_bn",
+   "a": [
+    1,
+    386
+   ],
+   "b": [
+    45,
+    386
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_bs",
+   "a": [
+    3,
+    219
+   ],
+   "b": [
+    45,
+    219
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_wp",
+   "a": [
+    21.5,
+    126
+   ],
+   "b": [
+    21.5,
+    222
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_w2",
+   "a": [
+    21.5,
+    12
+   ],
+   "b": [
+    21.5,
+    54
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_by1",
+   "a": [
+    5.75,
+    51
+   ],
+   "b": [
+    24.5,
+    51
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_by2",
+   "a": [
+    5.75,
+    129
+   ],
+   "b": [
+    24.5,
+    129
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_byw",
+   "a": [
+    8.75,
+    48
+   ],
+   "b": [
+    8.75,
+    132
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_x",
+   "a": [
+    276.5,
+    0
+   ],
+   "b": [
+    276.5,
+    168
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_ps",
+   "a": [
+    18.5,
+    165
+   ],
+   "b": [
+    279.5,
+    165
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_lb",
+   "a": [
+    279.5,
+    63
+   ],
+   "b": [
+    375.5,
+    63
+   ],
+   "t": 6,
+   "kind": "external"
+  },
+  {
+   "id": "w_ln",
+   "a": [
+    174,
+    451
+   ],
+   "b": [
+    250,
+    451
+   ],
+   "t": 8,
+   "kind": "external"
+  },
+  {
+   "id": "w_lw",
+   "a": [
+    178,
+    369
+   ],
+   "b": [
+    178,
+    455
+   ],
+   "t": 8,
+   "kind": "internal"
+  },
+  {
+   "id": "w_le",
+   "a": [
+    246,
+    369
+   ],
+   "b": [
+    246,
+    455
+   ],
+   "t": 8,
+   "kind": "internal"
+  },
+  {
+   "id": "w_ls",
+   "a": [
+    174,
+    373
+   ],
+   "b": [
+    250,
+    373
+   ],
+   "t": 8,
+   "kind": "internal"
+  },
+  {
+   "id": "w_ts",
+   "a": [
+    45,
+    387
+   ],
+   "b": [
+    107,
+    387
+   ],
+   "t": 4,
+   "kind": "internal"
+  },
+  {
+   "id": "w_te",
+   "a": [
+    105,
+    385
+   ],
+   "b": [
+    105,
+    449
+   ],
+   "t": 4,
+   "kind": "internal"
+  },
+  {
+   "id": "w_b1s",
+   "a": [
+    45,
+    218
+   ],
+   "b": [
+    178,
+    218
+   ],
+   "t": 4,
+   "kind": "internal"
+  },
+  {
+   "id": "w_b1e",
+   "a": [
+    176,
+    216
+   ],
+   "b": [
+    176,
+    369
+   ],
+   "t": 4,
+   "kind": "internal"
+  },
+  {
+   "id": "w_b2e",
+   "a": [
+    175.5,
+    12
+   ],
+   "b": [
+    175.5,
+    168
+   ],
+   "t": 4,
+   "kind": "internal"
+  },
+  {
+   "id": "w_wt2",
+   "a": [
+    177.5,
+    80
+   ],
+   "b": [
+    273.5,
+    80
+   ],
+   "t": 4,
+   "kind": "internal"
+  },
+  {
+   "id": "p_n",
+   "a": [
+    0,
+    473
+   ],
+   "b": [
+    413,
+    473
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 24
+  },
+  {
+   "id": "p_e",
+   "a": [
+    411,
+    0
+   ],
+   "b": [
+    411,
+    475
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 24
+  },
+  {
+   "id": "p_s1",
+   "a": [
+    0,
+    2
+   ],
+   "b": [
+    273.5,
+    2
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 24
+  },
+  {
+   "id": "p_s2",
+   "a": [
+    381.5,
+    2
+   ],
+   "b": [
+    413,
+    2
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 24
+  },
+  {
+   "id": "p_w1",
+   "a": [
+    2,
+    0
+   ],
+   "b": [
+    2,
+    216
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 24
+  },
+  {
+   "id": "p_w2",
+   "a": [
+    2,
+    389
+   ],
+   "b": [
+    2,
+    475
+   ],
+   "t": 4,
+   "kind": "parapet",
+   "h": 24
+  }
+ ],
+ "columns": [
+  {
+   "id": "c1",
+   "x": 377.5,
+   "y": 21,
+   "w": 8,
+   "d": 18
+  },
+  {
+   "id": "c2",
+   "x": 377.5,
+   "y": 382,
+   "w": 8,
+   "d": 18
+  },
+  {
+   "id": "c3",
+   "x": 22.5,
+   "y": 21,
+   "w": 8,
+   "d": 18
+  },
+  {
+   "id": "c4",
+   "x": 183,
+   "y": 16,
+   "w": 18,
+   "d": 8
+  },
+  {
+   "id": "c5",
+   "x": 377.5,
+   "y": 159,
+   "w": 8,
+   "d": 18
+  },
+  {
+   "id": "c6",
+   "x": 12,
+   "y": 451,
+   "w": 18,
+   "d": 8
+  },
+  {
+   "id": "c7",
+   "x": 183,
+   "y": 451,
+   "w": 18,
+   "d": 8
+  },
+  {
+   "id": "c8",
+   "x": 16.5,
+   "y": 164.5,
+   "w": 24,
+   "d": 8
+  },
+  {
+   "id": "c9",
+   "x": 246,
+   "y": 386,
+   "w": 8,
+   "d": 18
+  },
+  {
+   "id": "c10",
+   "x": 178,
+   "y": 386,
+   "w": 8,
+   "d": 18
+  },
+  {
+   "id": "c11",
+   "x": 7,
+   "y": 376,
+   "w": 8,
+   "d": 18
+  },
+  {
+   "id": "c12",
+   "x": 372.5,
+   "y": 451,
+   "w": 18,
+   "d": 8
+  },
+  {
+   "id": "c13",
+   "x": 173,
+   "y": 164.5,
+   "w": 18,
+   "d": 8
+  },
+  {
+   "id": "c14",
+   "x": 178,
+   "y": 223,
+   "w": 8,
+   "d": 18
+  },
+  {
+   "id": "c15",
+   "x": 372.5,
+   "y": 218,
+   "w": 18,
+   "d": 8
+  }
+ ],
+ "openings": [
+  {
+   "id": "o_w1n",
+   "wall": "w_n2",
+   "type": "window",
+   "tag": "W1",
+   "at": 36.5,
+   "width": 72,
+   "sill": 24,
+   "head": 84
+  },
+  {
+   "id": "o_vnw",
+   "wall": "w_wt",
+   "type": "ventilator",
+   "tag": "V",
+   "at": 36,
+   "width": 30,
+   "sill": 60,
+   "head": 84
+  },
+  {
+   "id": "o_tdn",
+   "wall": "w_te",
+   "type": "door",
+   "tag": "TD",
+   "at": 19,
+   "width": 30,
+   "sill": 0,
+   "head": 84,
+   "swing": "in-right"
+  },
+  {
+   "id": "o_sdw",
+   "wall": "w_wb",
+   "type": "sliding",
+   "tag": "SD",
+   "at": 86.5,
+   "width": 72,
+   "sill": 0,
+   "head": 84,
+   "swing": "sliding"
+  },
+  {
+   "id": "o_rd1",
+   "wall": "w_b1s",
+   "type": "door",
+   "tag": "RD",
+   "at": 111,
+   "width": 36,
+   "sill": 0,
+   "head": 84,
+   "swing": "in-left"
+  },
+  {
+   "id": "o_w2",
+   "wall": "w_wp",
+   "type": "window",
+   "tag": "W2",
+   "at": 66,
+   "width": 48,
+   "sill": 24,
+   "head": 84
+  },
+  {
+   "id": "o_rd2",
+   "wall": "w_ps",
+   "type": "door",
+   "tag": "RD",
+   "at": 28.0,
+   "width": 36,
+   "sill": 0,
+   "head": 84,
+   "swing": "in-right"
+  },
+  {
+   "id": "o_bw",
+   "wall": "w_byw",
+   "type": "window",
+   "tag": "BW",
+   "at": 42,
+   "width": 72,
+   "sill": 24,
+   "head": 84
+  },
+  {
+   "id": "o_wk",
+   "wall": "w_b2e",
+   "type": "opening",
+   "tag": null,
+   "at": 85.2,
+   "width": 30,
+   "sill": 0,
+   "head": 84
+  },
+  {
+   "id": "o_tds",
+   "wall": "w_wt2",
+   "type": "door",
+   "tag": "TD",
+   "at": 15.0,
+   "width": 30,
+   "sill": 0,
+   "head": 84,
+   "swing": "in-left"
+  },
+  {
+   "id": "o_ws",
+   "wall": "w_s",
+   "type": "window",
+   "tag": "W",
+   "at": 143.1,
+   "width": 24,
+   "sill": 36,
+   "head": 84
+  },
+  {
+   "id": "o_vs",
+   "wall": "w_s",
+   "type": "ventilator",
+   "tag": "V",
+   "at": 199.0,
+   "width": 30,
+   "sill": 60,
+   "head": 84
+  },
+  {
+   "id": "o_sde",
+   "wall": "w_lb",
+   "type": "sliding",
+   "tag": "SD",
+   "at": 48.1,
+   "width": 72,
+   "sill": 0,
+   "head": 84,
+   "swing": "sliding"
+  },
+  {
+   "id": "o_w1e",
+   "wall": "w_e",
+   "type": "window",
+   "tag": "W1",
+   "at": 114,
+   "width": 72,
+   "sill": 24,
+   "head": 84
+  },
+  {
+   "id": "o_w4_1",
+   "wall": "w_e",
+   "type": "window",
+   "tag": "W4",
+   "at": 361.1,
+   "width": 24,
+   "sill": 36,
+   "head": 96
+  },
+  {
+   "id": "o_w4_2",
+   "wall": "w_e",
+   "type": "window",
+   "tag": "W4",
+   "at": 321.15,
+   "width": 24,
+   "sill": 60,
+   "head": 120
+  },
+  {
+   "id": "o_w4_3",
+   "wall": "w_e",
+   "type": "window",
+   "tag": "W4",
+   "at": 277.1,
+   "width": 24,
+   "sill": 78,
+   "head": 138
+  },
+  {
+   "id": "o_w4_4",
+   "wall": "w_e",
+   "type": "window",
+   "tag": "W4",
+   "at": 234.2,
+   "width": 24,
+   "sill": 90,
+   "head": 150
+  },
+  {
+   "id": "o_lift",
+   "wall": "w_ls",
+   "type": "sliding",
+   "at": 38.5,
+   "width": 36,
+   "sill": 0,
+   "head": 84,
+   "swing": "sliding",
+   "name": "LIFT",
+   "note": "untagged on drawing; size assumed"
+  }
+ ],
+ "rooms": [
+  {
+   "id": "r_tnw",
+   "name": "A.TOILET",
+   "label": "8'0\"X5'0\"",
+   "labelDims": [
+    96,
+    60
+   ],
+   "poly": [
+    [
+     7,
+     389
+    ],
+    [
+     103,
+     389
+    ],
+    [
+     103,
+     449
+    ],
+    [
+     7,
+     449
+    ]
+   ],
+   "floor": "bath"
+  },
+  {
+   "id": "r_drs",
+   "name": "DRESS (BEDROOM-1)",
+   "label": "5'7\"X5'4\"",
+   "labelDims": [
+    67,
+    64
+   ],
+   "poly": [
+    [
+     107,
+     385
+    ],
+    [
+     174,
+     385
+    ],
+    [
+     174,
+     449
+    ],
+    [
+     107,
+     449
+    ]
+   ],
+   "floor": "wood"
+  },
+  {
+   "id": "r_bed1",
+   "name": "BEDROOM",
+   "label": "10'9\"X13'9\"",
+   "labelDims": [
+    129,
+    165
+   ],
+   "poly": [
+    [
+     45,
+     220
+    ],
+    [
+     174,
+     220
+    ],
+    [
+     174,
+     385
+    ],
+    [
+     45,
+     385
+    ]
+   ],
+   "floor": "wood"
+  },
+  {
+   "id": "r_balw",
+   "name": "BALCONY",
+   "label": "3'0\"X13'5\"",
+   "labelDims": [
+    36,
+    161
+   ],
+   "poly": [
+    [
+     3,
+     222
+    ],
+    [
+     39,
+     222
+    ],
+    [
+     39,
+     383
+    ],
+    [
+     3,
+     383
+    ]
+   ],
+   "floor": "deck"
+  },
+  {
+   "id": "r_lift",
+   "name": "LIFT",
+   "label": "5'0\"X5'10\"",
+   "labelDims": [
+    60,
+    70
+   ],
+   "poly": [
+    [
+     182,
+     377
+    ],
+    [
+     242,
+     377
+    ],
+    [
+     242,
+     447
+    ],
+    [
+     182,
+     447
+    ]
+   ],
+   "floor": "stone"
+  },
+  {
+   "id": "r_study",
+   "name": "STUDY",
+   "label": "10'5\"X6'0\"",
+   "labelDims": [
+    125,
+    72
+   ],
+   "poly": [
+    [
+     250,
+     377
+    ],
+    [
+     375.5,
+     377
+    ],
+    [
+     375.5,
+     449
+    ],
+    [
+     250,
+     449
+    ]
+   ],
+   "floor": "wood"
+  },
+  {
+   "id": "r_pas",
+   "name": "PASSAGE",
+   "label": "12'10\"X4'0\"",
+   "labelDims": [
+    154,
+    48
+   ],
+   "poly": [
+    [
+     24.5,
+     168
+    ],
+    [
+     178.5,
+     168
+    ],
+    [
+     178.5,
+     216
+    ],
+    [
+     24.5,
+     216
+    ]
+   ],
+   "floor": "tile"
+  },
+  {
+   "id": "r_bed2",
+   "name": "BEDROOM",
+   "label": "12'5\"X12'0\"",
+   "labelDims": [
+    149,
+    144
+   ],
+   "poly": [
+    [
+     24.5,
+     18
+    ],
+    [
+     173.5,
+     18
+    ],
+    [
+     173.5,
+     162
+    ],
+    [
+     24.5,
+     162
+    ]
+   ],
+   "floor": "wood"
+  },
+  {
+   "id": "r_bay",
+   "name": "SEATER WINDOW",
+   "label": null,
+   "labelDims": null,
+   "poly": [
+    [
+     11.75,
+     54
+    ],
+    [
+     24.5,
+     54
+    ],
+    [
+     24.5,
+     126
+    ],
+    [
+     11.75,
+     126
+    ]
+   ],
+   "floor": "wood"
+  },
+  {
+   "id": "r_wk",
+   "name": "WALK IN",
+   "label": "8'0\"X6'8\"",
+   "labelDims": [
+    96,
+    80
+   ],
+   "poly": [
+    [
+     177.5,
+     82
+    ],
+    [
+     273.5,
+     82
+    ],
+    [
+     273.5,
+     162
+    ],
+    [
+     177.5,
+     162
+    ]
+   ],
+   "floor": "wood"
+  },
+  {
+   "id": "r_ts",
+   "name": "A.TOILET",
+   "label": "8'0\"X5'0\"",
+   "labelDims": [
+    96,
+    60
+   ],
+   "poly": [
+    [
+     177.5,
+     18
+    ],
+    [
+     273.5,
+     18
+    ],
+    [
+     273.5,
+     78
+    ],
+    [
+     177.5,
+     78
+    ]
+   ],
+   "floor": "bath"
+  },
+  {
+   "id": "r_liv",
+   "name": "LIVING",
+   "label": "8'0\"X12'10\"",
+   "labelDims": [
+    96,
+    154
+   ],
+   "poly": [
+    [
+     279.5,
+     66
+    ],
+    [
+     375.5,
+     66
+    ],
+    [
+     375.5,
+     220
+    ],
+    [
+     279.5,
+     220
+    ]
+   ],
+   "floor": "tile"
+  },
+  {
+   "id": "r_bals",
+   "name": "BALCONY",
+   "label": "8'0\"X5'0\"",
+   "labelDims": [
+    96,
+    60
+   ],
+   "poly": [
+    [
+     279.5,
+     0
+    ],
+    [
+     375.5,
+     0
+    ],
+    [
+     375.5,
+     60
+    ],
+    [
+     279.5,
+     60
+    ]
+   ],
+   "floor": "deck"
+  },
+  {
+   "id": "r_hall",
+   "name": "STAIR LOBBY",
+   "label": null,
+   "labelDims": null,
+   "poly": [
+    [
+     178.5,
+     168
+    ],
+    [
+     279.5,
+     168
+    ],
+    [
+     279.5,
+     220
+    ],
+    [
+     375.5,
+     220
+    ],
+    [
+     375.5,
+     377
+    ],
+    [
+     250,
+     377
+    ],
+    [
+     250,
+     369
+    ],
+    [
+     178.5,
+     369
+    ]
+   ],
+   "floor": "tile"
+  }
+ ],
+ "slab": {
+  "poly": [
+   [
+    0,
+    0
+   ],
+   [
+    413,
+    0
+   ],
+   [
+    413,
+    475
+   ],
+   [
+    0,
+    475
+   ]
+  ],
+  "holes": [
+   [
+    [
+     279.5,
+     220
+    ],
+    [
+     375.5,
+     220
+    ],
+    [
+     375.5,
+     341
+    ],
+    [
+     279.5,
+     341
+    ]
+   ],
+   [
+    [
+     182,
+     377
+    ],
+    [
+     242,
+     377
+    ],
+    [
+     242,
+     447
+    ],
+    [
+     182,
+     447
+    ]
+   ]
+  ]
+ },
+ "stairs": [
+  {
+   "id": "s_int",
+   "name": "internal stair SF->TF (steps 1-21, UP)",
+   "steps": [
+    {
+     "poly": [
+      [
+       299.5,
+       341
+      ],
+      [
+       309.5,
+       341
+      ],
+      [
+       309.5,
+       377
+      ],
+      [
+       299.5,
+       377
+      ]
+     ],
+     "top": 5.714,
+     "n": 1
+    },
+    {
+     "poly": [
+      [
+       309.5,
+       341
+      ],
+      [
+       319.5,
+       341
+      ],
+      [
+       319.5,
+       377
+      ],
+      [
+       309.5,
+       377
+      ]
+     ],
+     "top": 11.429,
+     "n": 2
+    },
+    {
+     "poly": [
+      [
+       319.5,
+       341
+      ],
+      [
+       329.5,
+       341
+      ],
+      [
+       329.5,
+       377
+      ],
+      [
+       319.5,
+       377
+      ]
+     ],
+     "top": 17.143,
+     "n": 3
+    },
+    {
+     "poly": [
+      [
+       329.5,
+       341
+      ],
+      [
+       339.5,
+       341
+      ],
+      [
+       339.5,
+       377
+      ],
+      [
+       329.5,
+       377
+      ]
+     ],
+     "top": 22.857,
+     "n": 4
+    },
+    {
+     "poly": [
+      [
+       339.5,
+       341
+      ],
+      [
+       375.5,
+       341
+      ],
+      [
+       375.5,
+       377
+      ],
+      [
+       339.5,
+       377
+      ]
+     ],
+     "top": 28.571,
+     "n": 5
+    },
+    {
+     "poly": [
+      [
+       339.5,
+       331
+      ],
+      [
+       375.5,
+       331
+      ],
+      [
+       375.5,
+       341
+      ],
+      [
+       339.5,
+       341
+      ]
+     ],
+     "top": 34.286,
+     "n": 6
+    },
+    {
+     "poly": [
+      [
+       339.5,
+       321
+      ],
+      [
+       375.5,
+       321
+      ],
+      [
+       375.5,
+       331
+      ],
+      [
+       339.5,
+       331
+      ]
+     ],
+     "top": 40.0,
+     "n": 7
+    },
+    {
+     "poly": [
+      [
+       339.5,
+       311
+      ],
+      [
+       375.5,
+       311
+      ],
+      [
+       375.5,
+       321
+      ],
+      [
+       339.5,
+       321
+      ]
+     ],
+     "top": 45.714,
+     "n": 8
+    },
+    {
+     "poly": [
+      [
+       339.5,
+       301
+      ],
+      [
+       375.5,
+       301
+      ],
+      [
+       375.5,
+       311
+      ],
+      [
+       339.5,
+       311
+      ]
+     ],
+     "top": 51.429,
+     "n": 9
+    },
+    {
+     "poly": [
+      [
+       339.5,
+       291
+      ],
+      [
+       375.5,
+       291
+      ],
+      [
+       375.5,
+       301
+      ],
+      [
+       339.5,
+       301
+      ]
+     ],
+     "top": 57.143,
+     "n": 10
+    },
+    {
+     "poly": [
+      [
+       339.5,
+       281
+      ],
+      [
+       375.5,
+       281
+      ],
+      [
+       375.5,
+       291
+      ],
+      [
+       339.5,
+       291
+      ]
+     ],
+     "top": 62.857,
+     "n": 11
+    },
+    {
+     "poly": [
+      [
+       339.5,
+       271
+      ],
+      [
+       375.5,
+       271
+      ],
+      [
+       375.5,
+       281
+      ],
+      [
+       339.5,
+       281
+      ]
+     ],
+     "top": 68.571,
+     "n": 12
+    },
+    {
+     "poly": [
+      [
+       339.5,
+       261
+      ],
+      [
+       375.5,
+       261
+      ],
+      [
+       375.5,
+       271
+      ],
+      [
+       339.5,
+       271
+      ]
+     ],
+     "top": 74.286,
+     "n": 13
+    },
+    {
+     "poly": [
+      [
+       339.5,
+       220
+      ],
+      [
+       375.5,
+       220
+      ],
+      [
+       375.5,
+       261
+      ],
+      [
+       339.5,
+       261
+      ]
+     ],
+     "top": 80.0,
+     "n": 14
+    },
+    {
+     "poly": [
+      [
+       329.5,
+       220
+      ],
+      [
+       339.5,
+       220
+      ],
+      [
+       339.5,
+       256
+      ],
+      [
+       329.5,
+       256
+      ]
+     ],
+     "top": 85.714,
+     "n": 15
+    },
+    {
+     "poly": [
+      [
+       319.5,
+       220
+      ],
+      [
+       329.5,
+       220
+      ],
+      [
+       329.5,
+       256
+      ],
+      [
+       319.5,
+       256
+      ]
+     ],
+     "top": 91.429,
+     "n": 16
+    },
+    {
+     "poly": [
+      [
+       309.5,
+       220
+      ],
+      [
+       319.5,
+       220
+      ],
+      [
+       319.5,
+       256
+      ],
+      [
+       309.5,
+       256
+      ]
+     ],
+     "top": 97.143,
+     "n": 17
+    },
+    {
+     "poly": [
+      [
+       299.5,
+       220
+      ],
+      [
+       309.5,
+       220
+      ],
+      [
+       309.5,
+       256
+      ],
+      [
+       299.5,
+       256
+      ]
+     ],
+     "top": 102.857,
+     "n": 18
+    },
+    {
+     "poly": [
+      [
+       289.5,
+       220
+      ],
+      [
+       299.5,
+       220
+      ],
+      [
+       299.5,
+       256
+      ],
+      [
+       289.5,
+       256
+      ]
+     ],
+     "top": 108.571,
+     "n": 19
+    },
+    {
+     "poly": [
+      [
+       279.5,
+       220
+      ],
+      [
+       289.5,
+       220
+      ],
+      [
+       289.5,
+       256
+      ],
+      [
+       279.5,
+       256
+      ]
+     ],
+     "top": 114.286,
+     "n": 20
+    }
+   ]
+  }
+ ],
+ "lift": {
+  "poly": [
+   [
+    182,
+    377
+   ],
+   [
+    242,
+    377
+   ],
+   [
+    242,
+    447
+   ],
+   [
+    182,
+    447
+   ]
+  ]
+ },
+ "railings": [
+  {
+   "a": [
+    2,
+    222
+   ],
+   "b": [
+    2,
+    383
+   ],
+   "h": 36,
+   "z": 0,
+   "note": "west balcony edge"
+  },
+  {
+   "a": [
+    279.5,
+    1
+   ],
+   "b": [
+    375.5,
+    1
+   ],
+   "h": 36,
+   "z": 0,
+   "note": "SE balcony edge"
+  },
+  {
+   "a": [
+    279.5,
+    220
+   ],
+   "b": [
+    375.5,
+    220
+   ],
+   "h": 36,
+   "z": 0,
+   "note": "living side of stair well"
+  },
+  {
+   "a": [
+    279.5,
+    256
+   ],
+   "b": [
+    279.5,
+    341
+   ],
+   "h": 36,
+   "z": 0,
+   "note": "lobby side of stair well"
+  },
+  {
+   "a": [
+    279.5,
+    341
+   ],
+   "b": [
+    299.5,
+    341
+   ],
+   "h": 36,
+   "z": 0,
+   "note": "UP landing edge"
+  },
+  {
+   "a": [
+    299.5,
+    341
+   ],
+   "b": [
+    339.5,
+    341
+   ],
+   "h": 36,
+   "z": 14.3,
+   "note": "inner handrail flight 1-4 (approx, flat)"
+  },
+  {
+   "a": [
+    339.5,
+    256
+   ],
+   "b": [
+    339.5,
+    341
+   ],
+   "h": 36,
+   "z": 54.3,
+   "note": "inner handrail flight 6-13 (approx, flat)"
+  },
+  {
+   "a": [
+    289.5,
+    256
+   ],
+   "b": [
+    339.5,
+    256
+   ],
+   "h": 36,
+   "z": 100.0,
+   "note": "inner handrail flight 15-20 (approx, flat)"
+  }
+ ],
+ "furniture": [
+  {
+   "type": "bed",
+   "x": 133,
+   "y": 321.5,
+   "w": 78,
+   "d": 72,
+   "rot": 0
+  },
+  {
+   "type": "wardrobe",
+   "x": 91.9,
+   "y": 232.2,
+   "w": 92,
+   "d": 24,
+   "rot": 0
+  },
+  {
+   "type": "wardrobe",
+   "x": 140.5,
+   "y": 437,
+   "w": 67,
+   "d": 24,
+   "rot": 0
+  },
+  {
+   "type": "wc",
+   "x": 62.2,
+   "y": 436.2,
+   "w": 17,
+   "d": 21,
+   "rot": 0
+  },
+  {
+   "type": "basin",
+   "x": 95.5,
+   "y": 442,
+   "w": 15,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "bed",
+   "x": 108.7,
+   "y": 58.7,
+   "w": 72,
+   "d": 78,
+   "rot": 0
+  },
+  {
+   "type": "tv_unit",
+   "x": 127.5,
+   "y": 156.2,
+   "w": 92,
+   "d": 12,
+   "rot": 0
+  },
+  {
+   "type": "wardrobe",
+   "x": 40.8,
+   "y": 30.2,
+   "w": 32,
+   "d": 24,
+   "rot": 0
+  },
+  {
+   "type": "wardrobe",
+   "x": 215,
+   "y": 151.5,
+   "w": 74,
+   "d": 21,
+   "rot": 0
+  },
+  {
+   "type": "wardrobe",
+   "x": 262,
+   "y": 123,
+   "w": 20,
+   "d": 78,
+   "rot": 0
+  },
+  {
+   "type": "wc",
+   "x": 213.7,
+   "y": 31.2,
+   "w": 17,
+   "d": 21,
+   "rot": 0
+  },
+  {
+   "type": "basin",
+   "x": 185,
+   "y": 34,
+   "w": 14,
+   "d": 15,
+   "rot": 0
+  },
+  {
+   "type": "sofa",
+   "x": 357.8,
+   "y": 162.5,
+   "w": 30,
+   "d": 81,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 357,
+   "y": 107.6,
+   "w": 22,
+   "d": 22,
+   "rot": 0
+  },
+  {
+   "type": "desk",
+   "x": 365.5,
+   "y": 413,
+   "w": 16,
+   "d": 72,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 30,
+   "y": 245,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 30,
+   "y": 231,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 288,
+   "y": 48,
+   "w": 16,
+   "d": 16,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 300,
+   "y": 54,
+   "w": 16,
+   "d": 16,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 367,
+   "y": 52,
+   "w": 16,
+   "d": 16,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 367,
+   "y": 24,
+   "w": 16,
+   "d": 16,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 8,
+   "y": 464,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 23,
+   "y": 464,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 39,
+   "y": 465,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 385,
+   "y": 468,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 398,
+   "y": 466,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 399,
+   "y": 455,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 10.5,
+   "y": 209,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 10.5,
+   "y": 141,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 12,
+   "y": 22,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 27,
+   "y": 7,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 394,
+   "y": 36,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  },
+  {
+   "type": "plant",
+   "x": 392,
+   "y": 14,
+   "w": 14,
+   "d": 14,
+   "rot": 0
+  }
+ ],
+ "labels": [
+  {
+   "text": "UP",
+   "x": 293,
+   "y": 355
+  },
+  {
+   "text": "A.TOILET 8'0\"X5'0\"",
+   "x": 55.0,
+   "y": 419.0
+  },
+  {
+   "text": "DRESS (BEDROOM-1) 5'7\"X5'4\"",
+   "x": 140.5,
+   "y": 417.0
+  },
+  {
+   "text": "BEDROOM 10'9\"X13'9\"",
+   "x": 109.5,
+   "y": 302.5
+  },
+  {
+   "text": "BALCONY 3'0\"X13'5\"",
+   "x": 21.0,
+   "y": 302.5
+  },
+  {
+   "text": "LIFT 5'0\"X5'10\"",
+   "x": 212.0,
+   "y": 412.0
+  },
+  {
+   "text": "STUDY 10'5\"X6'0\"",
+   "x": 312.75,
+   "y": 413.0
+  },
+  {
+   "text": "PASSAGE 12'10\"X4'0\"",
+   "x": 101.5,
+   "y": 192.0
+  },
+  {
+   "text": "BEDROOM 12'5\"X12'0\"",
+   "x": 99.0,
+   "y": 90.0
+  },
+  {
+   "text": "SEATER WINDOW",
+   "x": 18.125,
+   "y": 90.0
+  },
+  {
+   "text": "WALK IN 8'0\"X6'8\"",
+   "x": 225.5,
+   "y": 122.0
+  },
+  {
+   "text": "A.TOILET 8'0\"X5'0\"",
+   "x": 225.5,
+   "y": 48.0
+  },
+  {
+   "text": "LIVING 8'0\"X12'10\"",
+   "x": 327.5,
+   "y": 143.0
+  },
+  {
+   "text": "BALCONY 8'0\"X5'0\"",
+   "x": 327.5,
+   "y": 30.0
+  },
+  {
+   "text": "STAIR LOBBY",
+   "x": 270.875,
+   "y": 283.5
+  }
+ ],
+ "assumptions": [
+  "Slab thickness 5\" (not written). Slab plate = full 413x475 outline incl. hatched planter band; holes = stair well [279.5..375.5]x[220..341] and lift shaft.",
+  "Hatched band between outer walls and the 34'-5\"x39'-7\" outline modelled as planter ledge with 4\" parapet 24\" high (height not written).",
+  "Outer wall faces measured, not on outline: N outer y=455 (outline 475 - 1'-8\"), E outer x=381.5 (outline 413 - 2'-7\" = 382, measured 381.6-381.7; 381.5 makes 12'5\"+4\"+8'+6\"+8'+6\" chain exact), S outer y=12, W toilet outer x=1, bedroom-2/passage outer x=18.5, BW bay outer x=5.75.",
+  "Lift clear 60x70 snapped to [182,242]x[377,447] (measured 182.3-242.3 x 377.1-447.1) with 8\" shaft walls, matching terrace.json.",
+  "Bedroom-1 east wall snapped to 174-178 (flush with lift shaft west face; measured 174.3-178.3).",
+  "Dressing alcove north of bedroom-1 (dims 5'-7\" x 5'-4\") made a separate room so BEDROOM 10'9\"X13'9\" bbox stays exact; no wall between them.",
+  "Stair: 21 risers of 120/21=5.714\"; treads 10\" going, flights 36\" wide; step 5 and step 14 are corner (winder-less square) treads as drawn; step 21 is the terrace floor so only steps 1-20 are treads.",
+  "SF slab hole leaves the north flight (steps 1-5 / UP landing) on slab: the FF->SF stair below has >=96\" headroom there; south+east part is open well.",
+  "Stair inner handrails modelled as flat railings at the mean tread height of each flight (spec has no sloped railing).",
+  "Door heads 84\" (7'0\" tags); lift door 36\" wide sliding, head 84\" (not tagged). Bedroom-2 -> walk-in 30\" gap has no leaf -> type opening, head 84\" assumed.",
+  "Furniture sizes/positions from the drawn symbols (approximate).",
+  "W4 stair windows: head = sill + 5'0\" as tagged (LINTEL blank); heads above the 115\" storey wall continue into the stair-core wall above"
+ ],
+ "discrepancies": [
+  "W4 stair windows (2'0\"X5'0\") have sills 3'0\", 5'0\", 6'6\", 7'6\" and blank LINTEL values; sill+5' gives heads 96/120/138/150\" which exceed the 115\" usable storey height, so heads capped at 115\" (W4 #2-#4 are therefore shorter than tagged 5'0\").",
+  "STUDY 10'5\" = 125\" but lift east face (250) to east wall inner face (375.5) = 125.5\" (0.4%).",
+  "Measured east outer face 381.6 vs 413 - 2'-7\" = 382.",
+  "Outline west edge is slightly slanted in the PDF (balcony railing line runs x 3.5 -> 1.2 from S to N); modelled straight.",
+  "Main NW staircase of GF/FF does not continue to SF; on SF that area is the NW A.TOILET / balcony."
+ ]
+}
