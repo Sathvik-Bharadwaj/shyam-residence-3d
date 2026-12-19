@@ -5,6 +5,7 @@
 // The URL parameter ?data=fixture|real overrides it at runtime (handy for debugging the deployed site).
 import type { ChecksFile, FloorData } from './types';
 import { fixtureFloors } from './fixtures';
+import { interior } from './interior';
 
 export const DATA_SOURCE: 'auto' | 'real' | 'fixture' = 'auto';
 
@@ -33,6 +34,8 @@ export const floors: FloorData[] = (
   source === 'fixture'
     ? fixtureFloors
     : (FLOOR_IDS.map((id) => file(id)).filter(Boolean) as FloorData[])
-).slice().sort((a, b) => a.elevation - b.elevation);
+)
+  .map((f) => (source !== 'fixture' && interior[f.id] ? { ...f, furniture: interior[f.id] } : f))
+  .sort((a, b) => a.elevation - b.elevation);
 
 export const checks: ChecksFile | null = (file('checks') as ChecksFile | undefined) ?? null;

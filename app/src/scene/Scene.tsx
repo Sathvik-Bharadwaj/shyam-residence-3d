@@ -7,6 +7,7 @@ import { compassRef, useStore } from '../store';
 import { Building } from './Building';
 import { Measure } from './Measure';
 import { WalkControls } from './WalkControls';
+import { DebugHook } from './DebugHook';
 
 const c = building.bounds.center;
 const size = building.bounds.max.clone().sub(building.bounds.min);
@@ -105,6 +106,7 @@ export function Scene() {
       <Measure />
       {mode === 'orbit' ? <Orbit /> : <WalkControls />}
       <CompassDriver />
+      <DebugHook />
     </>
   );
 }

@@ -5,10 +5,11 @@ import * as THREE from 'three';
 import { building, visibleFloorIds } from '../model';
 import { getMat, highlightMat, NO_SHADOW } from '../materials';
 import { useStore } from '../store';
+import { Site } from './Site';
 import type { FloorBuild } from '../geometry/build';
 import { K, pointInPoly } from '../units';
 
-function Merged({ geoms, cast = true }: { geoms: Record<string, THREE.BufferGeometry>; cast?: boolean }) {
+export function Merged({ geoms, cast = true }: { geoms: Record<string, THREE.BufferGeometry>; cast?: boolean }) {
   return (
     <>
       {Object.entries(geoms).map(([k, g]) => (
@@ -42,6 +43,7 @@ function Floor({ fb, visible }: { fb: FloorBuild; visible: boolean }) {
       <group visible={showRoof}>
         <Merged geoms={fb.groups.roof} />
       </group>
+      {building.facade.byFloor[fb.id] && <Merged geoms={building.facade.byFloor[fb.id]} />}
       {fb.rooms.map((r) => r.geometry && (
         <mesh
           key={r.room.id}
@@ -64,26 +66,6 @@ function Floor({ fb, visible }: { fb: FloorBuild; visible: boolean }) {
         fb.labels.map((l, i) => (
           <Html key={'l' + i} position={l.pos} center zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>
             <div className="plan-label">{l.text}</div>
-          </Html>
-        ))}
-    </group>
-  );
-}
-
-function Site() {
-  const showLabels = useStore((s) => s.showLabels);
-  const mode = useStore((s) => s.mode);
-  return (
-    <group>
-      <Merged geoms={building.site} cast={false} />
-      <mesh rotation-x={-Math.PI / 2} position={[building.bounds.center.x, -0.06, building.bounds.center.z]} receiveShadow>
-        <circleGeometry args={[400, 48]} />
-        <meshStandardMaterial color="#b9c4a2" roughness={1} />
-      </mesh>
-      {showLabels && mode === 'orbit' &&
-        building.roadLabels.map((l, i) => (
-          <Html key={i} position={l.pos} center zIndexRange={[10, 0]} style={{ pointerEvents: 'none' }}>
-            <div className="road-label">{l.text}</div>
           </Html>
         ))}
     </group>

@@ -1,15 +1,19 @@
 // Geometry generator: SPEC.md JSON (inches, plan x/y) → merged three.js geometry (metres).
 // Plan (x, y, z) → three (X = x, Y = z, Z = −y) × 0.0254.
 import * as THREE from 'three';
-import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import type { FloorData, Opening, Poly, Pt, Room, Wall } from '../types';
+import type { FloorData, Opening, Pt, Room, Wall } from '../types';
 import { K, polyArea, polyBBox, polyLabelPoint, pointInPoly } from '../units';
+import {
+  aabbFromBox, box, Buckets, DEFAULT_LOW_WALL, DEFAULT_ROOF, DEFAULT_SLAB, distPointSeg, extrudePoly, FINISH_OFFSET,
+  flatPoly, isAxisAligned, normalize, w3, WallFrame, type AABB, type MatKey,
+} from './core';
+import { buildFacade, type FacadeBuild } from './facade';
+import { buildWindow } from './windows';
 import { addFurniture, type PartSink } from './furniture';
 
-export type MatKey = string;
+export type { AABB, MatKey } from './core';
+export { extrudePoly, flatPoly, w3 } from './core';
 export type Category = 'structure' | 'glass' | 'furniture' | 'roof' | 'railing';
-
-export interface AABB { min: [number, number, number]; max: [number, number, number] }
 
 export interface RoomBuild {
   room: Room;
@@ -31,127 +35,20 @@ export interface FloorBuild {
   rooms: RoomBuild[];
   colliders: AABB[];
   walkable: THREE.BufferGeometry | null;
+  /** merged simple proxies (world metres, non-indexed) of furniture a walker must not pass through */
+  furnitureCollision: THREE.BufferGeometry | null;
   labels: { text: string; pos: [number, number, number] }[];
   warnings: string[];
 }
 
 export interface BuildingBuild {
   floors: FloorBuild[];
+  facade: FacadeBuild;
   site: Record<MatKey, THREE.BufferGeometry>;
   siteWalkable: THREE.BufferGeometry | null;
   roadLabels: { text: string; pos: [number, number, number] }[];
   bounds: { min: THREE.Vector3; max: THREE.Vector3; center: THREE.Vector3 };
   spawn: { pos: THREE.Vector3; yaw: number };
-}
-
-// ---------------------------------------------------------------- helpers
-const DEFAULT_SLAB = 5;
-const DEFAULT_ROOF = 5;
-const DEFAULT_LOW_WALL = 36;
-const FINISH_OFFSET = 0.25; // inches above slab top for room finish surfaces
-
-export const w3 = (x: number, y: number, z: number) => new THREE.Vector3(x * K, z * K, -y * K);
-
-function normalize(g: THREE.BufferGeometry): THREE.BufferGeometry {
-  let out = g.index ? g.toNonIndexed() : g;
-  if (out !== g) g.dispose();
-  for (const name of Object.keys(out.attributes)) {
-    if (name !== 'position' && name !== 'normal') out.deleteAttribute(name);
-  }
-  if (!out.attributes.normal) out.computeVertexNormals();
-  return out;
-}
-
-class Buckets {
-  private map = new Map<string, THREE.BufferGeometry[]>();
-  add(key: MatKey, g: THREE.BufferGeometry) {
-    const arr = this.map.get(key) ?? [];
-    arr.push(normalize(g));
-    this.map.set(key, arr);
-  }
-  merge(): Record<MatKey, THREE.BufferGeometry> {
-    const out: Record<MatKey, THREE.BufferGeometry> = {};
-    for (const [k, arr] of this.map) {
-      if (!arr.length) continue;
-      const m = arr.length === 1 ? arr[0] : mergeGeometries(arr, false);
-      if (m) {
-        m.computeBoundingSphere();
-        m.computeBoundingBox();
-        out[k] = m;
-      }
-      if (arr.length > 1) arr.forEach((g) => g.dispose());
-    }
-    return out;
-  }
-}
-
-/** Box of world-metre size (sx, sy, sz) transformed by matrix m (box centred at origin before m). */
-function box(sx: number, sy: number, sz: number, m: THREE.Matrix4) {
-  const g = new THREE.BoxGeometry(Math.max(sx, 1e-4), Math.max(sy, 1e-4), Math.max(sz, 1e-4));
-  g.applyMatrix4(m);
-  return g;
-}
-
-/** Extrude a plan polygon (inches) from z0 to z1 (inches). */
-export function extrudePoly(poly: Poly, z0: number, z1: number, holes: Poly[] = []): THREE.BufferGeometry {
-  const shape = new THREE.Shape(poly.map(([x, y]) => new THREE.Vector2(x * K, y * K)));
-  for (const h of holes) shape.holes.push(new THREE.Path(h.map(([x, y]) => new THREE.Vector2(x * K, y * K))));
-  const depth = Math.max((z1 - z0) * K, 1e-4);
-  const g = new THREE.ExtrudeGeometry(shape, { depth, bevelEnabled: false, steps: 1, curveSegments: 1 });
-  g.rotateX(-Math.PI / 2); // (x, y, z) → (x, z, −y)
-  g.translate(0, z0 * K, 0);
-  return g;
-}
-
-/** Flat polygon at height z (inches), facing up. */
-export function flatPoly(poly: Poly, z: number, holes: Poly[] = []): THREE.BufferGeometry {
-  const shape = new THREE.Shape(poly.map(([x, y]) => new THREE.Vector2(x * K, y * K)));
-  for (const h of holes) shape.holes.push(new THREE.Path(h.map(([x, y]) => new THREE.Vector2(x * K, y * K))));
-  const g = new THREE.ShapeGeometry(shape, 1);
-  g.rotateX(-Math.PI / 2);
-  g.translate(0, z * K, 0);
-  return g;
-}
-
-function aabbFromBox(sx: number, sy: number, sz: number, m: THREE.Matrix4): AABB {
-  const b = new THREE.Box3(new THREE.Vector3(-sx / 2, -sy / 2, -sz / 2), new THREE.Vector3(sx / 2, sy / 2, sz / 2));
-  b.applyMatrix4(m);
-  return { min: b.min.toArray() as AABB['min'], max: b.max.toArray() as AABB['max'] };
-}
-
-function isAxisAligned(theta: number) {
-  const r = ((theta % (Math.PI / 2)) + Math.PI / 2) % (Math.PI / 2);
-  return r < 1e-3 || Math.PI / 2 - r < 1e-3;
-}
-
-/** Wall-local frame: u along a→b, v = left normal, z up. Returns world matrix for a local point/rotation. */
-class WallFrame {
-  readonly L: number;
-  readonly theta: number;
-  readonly base: THREE.Matrix4;
-  constructor(readonly wall: Wall, readonly elev: number) {
-    const dx = wall.b[0] - wall.a[0];
-    const dy = wall.b[1] - wall.a[1];
-    this.L = Math.hypot(dx, dy);
-    this.theta = Math.atan2(dy, dx);
-    this.base = new THREE.Matrix4()
-      .makeRotationY(this.theta)
-      .setPosition(w3(wall.a[0], wall.a[1], elev));
-  }
-  /** Matrix for an object whose centre is at local (u, v, z) inches, rotated `ang` about vertical (local). */
-  at(u: number, v: number, z: number, ang = 0) {
-    const local = new THREE.Matrix4().makeRotationY(ang).setPosition(u * K, z * K, -v * K);
-    return this.base.clone().multiply(local);
-  }
-  dir(): Pt { return [Math.cos(this.theta), Math.sin(this.theta)]; }
-}
-
-function distPointSeg(p: Pt, a: Pt, b: Pt) {
-  const dx = b[0] - a[0], dy = b[1] - a[1];
-  const l2 = dx * dx + dy * dy;
-  let t = l2 ? ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / l2 : 0;
-  t = Math.max(0, Math.min(1, t));
-  return Math.hypot(p[0] - (a[0] + t * dx), p[1] - (a[1] + t * dy));
 }
 
 const wallMat = (w: Wall) =>
@@ -306,8 +203,10 @@ export function buildFloor(floors: FloorData[], index: number): FloorBuild {
 
   // ---- furniture
   const sink: PartSink = (key, g) => furniture.add(key, g);
+  const furnCollide = new Buckets();
+  const collide = (g: THREE.BufferGeometry) => furnCollide.add('c', g);
   for (const item of f.furniture ?? []) {
-    const ok = addFurniture(item, elevIn, sink);
+    const ok = addFurniture(item, elevIn, sink, collide);
     if (!ok) warnings.push(`${f.id}: unknown furniture type "${item.type}" (drawn as a box)`);
   }
 
@@ -353,6 +252,7 @@ export function buildFloor(floors: FloorData[], index: number): FloorBuild {
     },
     rooms, colliders,
     walkable: walkMerged.walk ?? null,
+    furnitureCollision: furnCollide.merge().c ?? null,
     labels, warnings,
   };
 }
@@ -393,17 +293,7 @@ function buildOpening(
   };
 
   if (o.type === 'window' || o.type === 'ventilator') {
-    const depth = Math.min(t, 4);
-    frame(depth, true);
-    if (o.type === 'window' && w > 40) {
-      const n = Math.max(1, Math.round(w / 36) - 1);
-      for (let i = 1; i <= n; i++)
-        structure.add('frame', box(1.5 * K, (h - 2 * FW) * K, depth * K, fr.at(u0 + (w * i) / (n + 1), 0, zc)));
-    }
-    glass.add(o.type === 'ventilator' ? 'frosted' : 'glass',
-      box((w - 2 * FW) * K, (h - 2 * FW) * K, 0.4 * K, fr.at(uc, 0, zc)));
-    // window sill stone
-    if (o.type === 'window' && sill > 0) structure.add('sillStone', box((w + 4) * K, 1 * K, (t + 2) * K, fr.at(uc, 0, sill - 0.5)));
+    buildWindow({ o, u0, u1, sill, head, wall, fr, structure, glass });
     return;
   }
 
@@ -493,6 +383,7 @@ export function buildBuilding(floors: FloorData[]): BuildingBuild {
 
   return {
     floors: built,
+    facade: buildFacade(floors),
     site: site.merge(),
     siteWalkable: siteWalk.merge().walk ?? null,
     roadLabels,

@@ -14,6 +14,7 @@ interface State {
   showLabels: boolean;
   showFurniture: boolean;
   showRoof: boolean;
+  showContext: boolean; // neighbourhood surroundings
   xray: boolean;
   measuring: boolean;
   measurePts: THREE.Vector3[];
@@ -33,6 +34,7 @@ export const useStore = create<State>((set) => ({
   showLabels: true,
   showFurniture: true,
   showRoof: true,
+  showContext: true,
   xray: false,
   measuring: false,
   measurePts: [],

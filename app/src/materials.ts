@@ -58,6 +58,11 @@ export const materials: Record<string, THREE.Material> = {
   road: std('#5b5d60', { roughness: 0.95 }),
 };
 
+/** Other modules (furniture, facade, context …) register their own materials here, with a key prefix. */
+export function registerMaterials(rec: Record<string, THREE.Material>) {
+  Object.assign(materials, rec);
+}
+
 export const fallbackMat = std('#cccccc');
 export const getMat = (k: string) => materials[k] ?? fallbackMat;
 

@@ -5,8 +5,10 @@ import type { Furniture } from '../types';
 import { K } from '../units';
 
 export type PartSink = (matKey: string, g: THREE.BufferGeometry) => void;
+/** Receives simple solid proxies (boxes, world metres) for walk-mode collision. */
+export type CollideSink = (g: THREE.BufferGeometry) => void;
 
-export function addFurniture(item: Furniture, elevIn: number, sink: PartSink): boolean {
+export function addFurniture(item: Furniture, elevIn: number, sink: PartSink, _collide?: CollideSink): boolean {
   const rot = ((item.rot ?? 0) * Math.PI) / 180;
   const base = new THREE.Matrix4().makeRotationY(rot).setPosition(item.x * K, elevIn * K, -item.y * K);
   const W = item.w, D = item.d;

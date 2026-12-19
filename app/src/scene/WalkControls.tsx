@@ -6,7 +6,12 @@ import { building } from '../model';
 import { touchInput, useStore } from '../store';
 import { EYE, makeWorld, RUN, WALK, type Body } from './walkPhysics';
 
-export const walkApi: { lock: () => void; respawn: () => void } = { lock: () => {}, respawn: () => {} };
+export const walkApi: {
+  lock: () => void;
+  respawn: () => void;
+  /** Debug / screenshots: place the walker (world metres; feet = floor height under the feet; yaw/pitch in radians). */
+  teleport: (x: number, z: number, feet: number, yaw?: number, pitch?: number) => void;
+} = { lock: () => {}, respawn: () => {}, teleport: () => {} };
 
 export const isTouch = () =>
   typeof window !== 'undefined' && (window.matchMedia?.('(pointer: coarse)').matches || 'ontouchstart' in window);
@@ -50,6 +55,12 @@ export function WalkControls() {
       } catch { fallback(); }
     };
     walkApi.respawn = respawn;
+    walkApi.teleport = (x, z, feet, yaw = 0, pitch = 0) => {
+      body.current = { x, z, feet, vy: 0 };
+      camera.position.set(x, feet + EYE, z);
+      euler.current.set(pitch, yaw, 0);
+      camera.quaternion.setFromEuler(euler.current);
+    };
     const kd = (e: KeyboardEvent) => {
       keys.current[e.code] = true;
       if (e.code === 'Escape' && useStore.getState().dragLook) useStore.getState().set({ locked: false, dragLook: false });

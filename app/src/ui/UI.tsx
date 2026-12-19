@@ -6,6 +6,8 @@ import { isTouch, walkApi } from '../scene/WalkControls';
 import { compassRef, touchInput, useStore, type FloorMode } from '../store';
 import { ftIn, K, metres } from '../units';
 import { parseDims } from '../validate';
+import { GraphicsPanel } from './GraphicsPanel';
+import { WalkHud } from './WalkHud';
 
 const TITLE = 'Proposed Residence — Mr. Shyam, Bengaluru · Interactive 3D';
 
@@ -82,8 +84,11 @@ function Panel() {
             {s.showLabels && s.floorMode === 'all' && s.mode === 'orbit' && <div className="note">Pick a floor above to see its room labels.</div>}
             <Toggle label="Furniture" value={s.showFurniture} onChange={(v) => s.set({ showFurniture: v })} />
             <Toggle label="Roof / headroom slabs" value={s.showRoof} onChange={(v) => s.set({ showRoof: v })} />
+            <Toggle label="Surroundings" value={s.showContext} onChange={(v) => s.set({ showContext: v })} hint="Neighbouring buildings, roads and trees" />
             <Toggle label="X-ray walls" value={s.xray} onChange={(v) => { setXray(v); s.set({ xray: v }); }} />
           </section>
+
+          <GraphicsPanel />
 
           <section>
             <h4>Tools</h4>
@@ -342,6 +347,7 @@ export function UI() {
       <RoomCard />
       <Compass />
       <WalkOverlay />
+      <WalkHud />
       <ChecksModal />
       <Help />
       {measuring && <div className="tool-hint">Measure: click two points on any surface</div>}
