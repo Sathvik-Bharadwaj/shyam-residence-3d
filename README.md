@@ -36,6 +36,7 @@ node checker/check.mjs          # accuracy report -> data/checks.json
 cd app && npm ci && npm run dev  # local viewer
 npx tsx scripts/walk-test.ts     # walk-mode collision regression suite (must print RESULT: PASS)
 npx tsx scripts/check-placement.mts  # furniture vs walls / doors / slabs
+npx tsx scripts/governor-test.ts     # Auto-quality rule (holds Medium down to ~38 fps before dropping to Low)
 npm run build                    # static build in app/dist
 ```
 Deployed to GitHub Pages by `.github/workflows/pages.yml` on every push to `main`.
