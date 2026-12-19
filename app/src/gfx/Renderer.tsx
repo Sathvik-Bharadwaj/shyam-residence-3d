@@ -3,10 +3,10 @@
 import { useEffect, useMemo, useRef } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import * as THREE from 'three';
-import { BloomEffect, EffectComposer, EffectPass, RenderPass, ToneMappingEffect, ToneMappingMode, VignetteEffect } from 'postprocessing';
+import { BloomEffect, EffectComposer, EffectPass, RenderPass, SMAAEffect, SMAAPreset, ToneMappingEffect, ToneMappingMode, VignetteEffect } from 'postprocessing';
 import { N8AOPostPass } from 'n8ao';
 import { setTextureAnisotropy } from '../materials';
-import { TIERS, useGfx, type Tier } from './store';
+import { strongGpu, TIERS, useGfx, type Tier } from './store';
 import { loading } from './loading';
 
 const ORDER: Tier[] = ['low', 'medium', 'high'];
@@ -54,8 +54,10 @@ export function Renderer() {
     const withBloom = new EffectPass(camera, bloom, tone, vignette);
     const noBloom = new EffectPass(camera, tone, vignette);
     withBloom.dithering = true; noBloom.dithering = true;
-    composer.addPass(render); composer.addPass(ao); composer.addPass(withBloom); composer.addPass(noBloom);
-    return { composer, render, ao, bloom, tone, withBloom, noBloom };
+    // tiers without MSAA get SMAA on the tone-mapped image instead (≈1 ms; MSAA on the HDR buffer costs several)
+    const smaa = new EffectPass(camera, new SMAAEffect({ preset: SMAAPreset.HIGH }));
+    composer.addPass(render); composer.addPass(ao); composer.addPass(withBloom); composer.addPass(noBloom); composer.addPass(smaa);
+    return { composer, render, ao, bloom, tone, withBloom, noBloom, smaa };
   }, [gl, scene, camera]);
   useEffect(() => () => chain.composer.dispose(), [chain]);
   useEffect(() => {
@@ -64,13 +66,15 @@ export function Renderer() {
   }, [chain, gl]);
 
   useEffect(() => {
-    const { composer, ao, withBloom, noBloom } = chain;
+    const { composer, ao, withBloom, noBloom, smaa } = chain;
+    const useSmaa = T.msaa === 0;
     composer.multisampling = Math.min(T.msaa, gl.capabilities.maxSamples);
     ao.enabled = T.ao !== 'off';
     if (T.ao !== 'off') ao.setQualityMode(T.ao === 'high' ? 'High' : T.ao === 'medium' ? 'Medium' : 'Low');
     ao.configuration.halfRes = T.aoHalf;
     withBloom.enabled = T.bloom; noBloom.enabled = !T.bloom;
-    withBloom.renderToScreen = T.bloom; noBloom.renderToScreen = !T.bloom;
+    withBloom.renderToScreen = T.bloom && !useSmaa; noBloom.renderToScreen = !T.bloom && !useSmaa;
+    smaa.enabled = useSmaa; smaa.renderToScreen = useSmaa;
   }, [chain, T, gl]);
 
   useEffect(() => {
@@ -83,7 +87,7 @@ export function Renderer() {
   useEffect(() => { chain.composer.setSize(size.width, size.height); }, [chain, size, dpr]);
 
   // ---- Auto quality: step down when the frame rate sags, cautiously step back up when there is clear headroom
-  const acc = useRef({ t: 0, n: 0, hold: 5, failed: new Set<Tier>(), good: 0, bad: 0 });
+  const acc = useRef({ t: 0, n: 0, hold: 5, failed: new Set<Tier>(strongGpu ? [] : ['high']), good: 0, bad: 0 });
   useEffect(() => { acc.current.hold = 2.5; acc.current.t = 0; acc.current.n = 0; }, [tier]);
 
   useFrame((_, dt) => {

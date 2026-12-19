@@ -76,7 +76,7 @@ export function basin(k: Kit) {
     k.box('furn:shadow', 0, wallY - Math.min(D, 0.42) / 2 - 0.02, 0.8585, W * 0.62, Math.min(D, 0.42) * 0.5, 0.002);
     mixer(k, 0, wallY - 0.05, 0.86, 0.14, 0.11);
     k.tube('furn:chrome', [[0, wallY - 0.16, 0.7], [0, wallY - 0.16, 0.56], [0, wallY - 0.1, 0.52], [0, wallY - 0.01, 0.52]], 0.016, 8, 14);
-    if (mirrorOn) { k.rbox('furn:black', 0, wallY - 0.01, 1.1, Math.max(W, 0.45), 0.02, 0.7, 0.006, 1); k.box('furn:mirror', 0, wallY - 0.0205, 1.11, Math.max(W, 0.45) - 0.02, 0.001, 0.68); }
+    if (mirrorOn) { k.rbox('furn:black', 0, wallY - 0.01, 1.1, Math.max(W, 0.45), 0.02, 0.7, 0.006, 1); k.box('furn:mirror', 0, wallY - 0.023, 1.11, Math.max(W, 0.45) - 0.02, 0.006, 0.68); }
     k.solid(0, wallY - Math.min(D, 0.42) / 2, 0, W - 0.04, Math.min(D, 0.42) - 0.04, 0.88);
     return;
   }
@@ -117,7 +117,7 @@ export function basin(k: Kit) {
       k.place('furn:black', back, bx, wallY - 0.007, mz + r);
     } else {
       k.rbox('furn:black', 0, wallY - 0.01, mz, mw, 0.02, mh, 0.012, 2);
-      k.box('furn:mirror', 0, wallY - 0.0205, mz + 0.008, mw - 0.016, 0.001, mh - 0.016);
+      k.box('furn:mirror', 0, wallY - 0.023, mz + 0.008, mw - 0.016, 0.006, mh - 0.016);
     }
     // wall light above the mirror
     k.rbox('furn:black', 0, wallY - 0.025, mz + mh + 0.08, 0.1, 0.05, 0.03, 0.008, 1);

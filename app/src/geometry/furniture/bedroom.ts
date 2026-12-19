@@ -115,11 +115,11 @@ export function wardrobe(k: Kit) {
       const y = front + (i % 2 === 0 ? 0.012 : 0.036);
       if (i === mi) {
         k.rbox('furn:black', x, y, z0, pw, 0.02, dh, 0.003, 1);
-        k.box('furn:mirror', x, y - 0.0105, z0 + 0.025, pw - 0.05, 0.001, dh - 0.05);
+        k.box('furn:mirror', x, y - 0.013, z0 + 0.025, pw - 0.05, 0.006, dh - 0.05);
       } else k.rbox(door, x, y, z0, pw, 0.02, dh, 0.003, 1);
       // recessed flush pull
       const hx = x + (i < n / 2 ? 1 : -1) * (pw / 2 - 0.05);
-      k.box('furn:black', hx, y - 0.0105, 0.95, 0.022, 0.002, 0.32);
+      k.box('furn:black', hx, y - (i === mi ? 0.018 : 0.012), 0.95, 0.022, 0.004, 0.32);
     }
     k.box('furn:black', 0, front + 0.024, H - 0.004, W, 0.05, 0.012);
     k.box('furn:black', 0, front + 0.024, plinth - 0.006, W, 0.05, 0.01);
@@ -188,7 +188,7 @@ export function mirror(k: Kit) {
   if (variant === 'round') return roundMirror(k, 0, D / 2, W / 2, W / 2, str(it.frame, 'furn:black'));
   const frame = str(it.frame, 'furn:black');
   k.rbox(frame, 0, D / 2 - 0.012, 0, W, 0.024, H, 0.006, 1);
-  k.box('furn:mirror', 0, D / 2 - 0.0245, 0.012, W - 0.024, 0.001, H - 0.024);
+  k.box('furn:mirror', 0, D / 2 - 0.027, 0.012, W - 0.024, 0.006, H - 0.024);
 }
 
 export const bedroomBuilders = { bed, bedside, wardrobe, dresser, mirror };

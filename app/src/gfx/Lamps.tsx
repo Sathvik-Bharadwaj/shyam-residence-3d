@@ -95,7 +95,7 @@ function ceilingLamps(): Lamp[] {
 }
 
 /** lamp power by time of day: [facade, interior] */
-const POWER: Record<TimeOfDay, [number, number]> = { day: [0.8, 0], evening: [1.5, 5.0], night: [1.3, 4.2] };
+const POWER: Record<TimeOfDay, [number, number]> = { day: [0, 0], evening: [1.5, 5.0], night: [1.3, 4.2] };
 /** emissive level of the ceiling fittings' diffusers */
 const GLOW: Record<TimeOfDay, number> = { day: 0, evening: 2.6, night: 2.4 };
 

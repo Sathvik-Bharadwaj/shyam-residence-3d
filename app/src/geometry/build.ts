@@ -500,7 +500,8 @@ function computeSpawn(ground: FloorData | undefined, box3: THREE.Box3): Building
   // tangent pointing towards the middle of the facade
   let tx = -ny, ty = nx;
   if ((cxIn - mx) * tx + (cyIn - my) * ty < 0) { tx = -tx; ty = -ty; }
-  const pos = w3(mx + nx * 250 + tx * 95, my + ny * 250 + ty * 95, 0);
-  const target = w3(mx + tx * 60, my + ty * 60, 0);
+  const pos = w3(mx + nx * 250 + tx * 70, my + ny * 250 + ty * 70, 0);
+  // look straight at the gate, so walking forward from the spawn leads to the entrance
+  const target = w3(mx, my, 0);
   return { pos, yaw: look(pos, target.x, target.z), pitch: 0.2 };
 }
