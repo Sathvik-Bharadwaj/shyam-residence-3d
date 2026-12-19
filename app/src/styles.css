@@ -119,3 +119,42 @@ ul.lint li.ok { color: var(--pass); }
 }
 
 .note { font-size: 11px; color: var(--muted); margin: 2px 0 4px 24px; }
+
+/* ---- walk HUD */
+kbd { display: inline-block; min-width: 18px; padding: 1px 5px; margin: 0 1px; font: 600 11px/16px ui-monospace, SFMono-Regular, Menlo, monospace; text-align: center; color: #fff; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.38); border-radius: 4px; }
+.modal-card kbd, .walk-start kbd { color: var(--ink); background: #f1f3f5; border-color: var(--line); }
+.crosshair { transition: transform 0.15s ease, border-color 0.15s ease; }
+.crosshair.active { transform: scale(1.5); border-color: #fff; }
+.hud-where { position: absolute; top: 46px; left: 50%; transform: translateX(-50%); z-index: 25; pointer-events: none; white-space: nowrap; background: rgba(20,24,28,0.62); color: #fff; font-size: 12.5px; letter-spacing: 0.2px; padding: 5px 13px; border-radius: 99px; }
+.hud-where em { font-style: normal; opacity: 0.8; margin-left: 10px; padding-left: 10px; border-left: 1px solid rgba(255,255,255,0.3); }
+.hud-prompt { position: absolute; left: 50%; top: calc(50% + 34px); transform: translateX(-50%); z-index: 25; pointer-events: none; white-space: nowrap; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center; background: rgba(20,24,28,0.72); color: #fff; font-size: 13px; padding: 6px 13px 6px 8px; border-radius: 9px; }
+.hud-prompt kbd { font-size: 12px; line-height: 18px; min-width: 22px; background: #fff; color: #1f2933; border-color: #fff; }
+.hud-prompt small { flex-basis: 100%; text-align: center; opacity: 0.8; font-size: 11.5px; }
+.hud-use { position: absolute; right: 22px; bottom: 150px; z-index: 36; min-width: 120px; padding: 13px 18px; font-size: 15px; font-weight: 600; border-radius: 99px; background: rgba(255,255,255,0.94); box-shadow: 0 3px 14px rgba(0,0,0,0.28); }
+.hud-map-btn { position: absolute; right: 16px; top: 88px; z-index: 36; }
+.walk-hint.legend { display: flex; gap: 14px; align-items: center; background: rgba(20,24,28,0.6); padding: 6px 14px; }
+.walk-hint.legend span { opacity: 0.95; }
+.minimap { position: absolute; right: 14px; top: 46px; z-index: 24; pointer-events: none; padding: 7px 7px 4px; background: rgba(255,255,255,0.86); border: 1px solid var(--line); border-radius: 11px; box-shadow: 0 4px 18px rgba(0,0,0,0.16); backdrop-filter: blur(6px); }
+.minimap.touch { top: 128px; }
+.minimap svg { display: block; }
+.mm-cap { display: flex; justify-content: space-between; font-size: 10.5px; color: var(--muted); padding: 3px 2px 1px; letter-spacing: 0.3px; }
+.mm-plot { fill: #e9eee6; stroke: none; }
+.mm-slab { fill: #fbfaf7; stroke: none; }
+.mm-step { fill: none; stroke: #b9c0c7; stroke-width: 1.4; }
+.mm-lift { fill: #e3e7eb; stroke: #9aa3ad; stroke-width: 1.5; }
+.mm-wall { stroke: #39434d; stroke-linecap: square; }
+.mm-low { stroke: #9aa3ad; stroke-linecap: butt; }
+.mm-col { fill: #39434d; }
+.mm-gap { stroke: #fbfaf7; stroke-linecap: butt; }
+.mm-win { stroke: #6aa5cf; stroke-width: 2.4; }
+.mm-me { fill: var(--accent); stroke: #fff; stroke-width: 2.2; stroke-linejoin: round; }
+.mm-me-halo { fill: rgba(47,111,159,0.2); }
+.lift-panel { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 37; width: 232px; padding: 14px 14px 10px; border-radius: 13px; background: rgba(28,32,36,0.9); color: #fff; box-shadow: 0 10px 40px rgba(0,0,0,0.4); backdrop-filter: blur(8px); }
+.lp-title { font-size: 11px; text-transform: uppercase; letter-spacing: 1.2px; opacity: 0.65; margin-bottom: 9px; }
+.lp-row { display: flex; flex-direction: column; gap: 6px; }
+.lp-row button { display: flex; align-items: center; gap: 12px; text-align: left; padding: 7px 10px; color: #fff; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.16); border-radius: 9px; }
+.lp-row button:hover { background: rgba(255,255,255,0.16); border-color: rgba(255,255,255,0.4); }
+.lp-row button b { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.7); font-size: 13px; }
+.lp-row button.here b { background: #ffb347; border-color: #ffb347; color: #1f2933; }
+.lp-row button span { font-size: 13px; }
+.lp-foot { margin-top: 10px; font-size: 11.5px; opacity: 0.75; text-align: center; }

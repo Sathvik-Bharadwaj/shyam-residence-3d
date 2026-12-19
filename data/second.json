@@ -351,90 +351,6 @@
    ],
    "t": 4,
    "kind": "internal"
-  },
-  {
-   "id": "p_n",
-   "a": [
-    0,
-    473
-   ],
-   "b": [
-    413,
-    473
-   ],
-   "t": 4,
-   "kind": "parapet",
-   "h": 24
-  },
-  {
-   "id": "p_e",
-   "a": [
-    411,
-    0
-   ],
-   "b": [
-    411,
-    475
-   ],
-   "t": 4,
-   "kind": "parapet",
-   "h": 24
-  },
-  {
-   "id": "p_s1",
-   "a": [
-    0,
-    2
-   ],
-   "b": [
-    273.5,
-    2
-   ],
-   "t": 4,
-   "kind": "parapet",
-   "h": 24
-  },
-  {
-   "id": "p_s2",
-   "a": [
-    381.5,
-    2
-   ],
-   "b": [
-    413,
-    2
-   ],
-   "t": 4,
-   "kind": "parapet",
-   "h": 24
-  },
-  {
-   "id": "p_w1",
-   "a": [
-    2,
-    0
-   ],
-   "b": [
-    2,
-    216
-   ],
-   "t": 4,
-   "kind": "parapet",
-   "h": 24
-  },
-  {
-   "id": "p_w2",
-   "a": [
-    2,
-    389
-   ],
-   "b": [
-    2,
-    475
-   ],
-   "t": 4,
-   "kind": "parapet",
-   "h": 24
   }
  ],
  "columns": [
@@ -613,11 +529,11 @@
    "wall": "w_ps",
    "type": "door",
    "tag": "RD",
-   "at": 28.0,
+   "at": 28,
    "width": 36,
    "sill": 0,
    "head": 84,
-   "swing": "in-right"
+   "swing": "out-right"
   },
   {
    "id": "o_bw",
@@ -644,11 +560,11 @@
    "wall": "w_wt2",
    "type": "door",
    "tag": "TD",
-   "at": 15.0,
+   "at": 15,
    "width": 30,
    "sill": 0,
    "head": 84,
-   "swing": "in-left"
+   "swing": "out-left"
   },
   {
    "id": "o_ws",
@@ -665,7 +581,7 @@
    "wall": "w_s",
    "type": "ventilator",
    "tag": "V",
-   "at": 199.0,
+   "at": 199,
    "width": 30,
    "sill": 60,
    "head": 84
@@ -1204,7 +1120,58 @@
      447
     ]
    ]
-  ]
+  ],
+  "plate": [
+   [
+    1,
+    216
+   ],
+   [
+    18.5,
+    216
+   ],
+   [
+    18.5,
+    132
+   ],
+   [
+    5.75,
+    132
+   ],
+   [
+    5.75,
+    48
+   ],
+   [
+    18.5,
+    48
+   ],
+   [
+    18.5,
+    12
+   ],
+   [
+    273.5,
+    12
+   ],
+   [
+    273.5,
+    0
+   ],
+   [
+    381.5,
+    0
+   ],
+   [
+    381.5,
+    455
+   ],
+   [
+    1,
+    455
+   ]
+  ],
+  "note": "poly = 34'-5\" x 39'-7\" dimension box (kept for the outline checks); plate = the floor plate actually built (outer faces of walls / balconies) - the engine uses plate when present"
  },
  "stairs": [
   {
@@ -1362,7 +1329,7 @@
        331
       ]
      ],
-     "top": 40.0,
+     "top": 40,
      "n": 7
     },
     {
@@ -1516,7 +1483,7 @@
        261
       ]
      ],
-     "top": 80.0,
+     "top": 80,
      "n": 14
     },
     {
@@ -1651,6 +1618,112 @@
      "top": 114.286,
      "n": 20
     }
+   ],
+   "guards": [
+    {
+     "a": [
+      299.5,
+      375.4
+     ],
+     "b": [
+      339.5,
+      375.4
+     ],
+     "za": 5.714,
+     "zb": 28.571,
+     "note": "study side of flight 1-4"
+    },
+    {
+     "a": [
+      339.5,
+      375.4
+     ],
+     "b": [
+      374,
+      375.4
+     ],
+     "za": 28.571,
+     "zb": 28.571,
+     "note": "study side of landing 5"
+    },
+    {
+     "a": [
+      299.5,
+      342.6
+     ],
+     "b": [
+      339.5,
+      342.6
+     ],
+     "za": 5.714,
+     "zb": 28.571,
+     "note": "well side of flight 1-4"
+    },
+    {
+     "a": [
+      340.9,
+      341
+     ],
+     "b": [
+      340.9,
+      261
+     ],
+     "za": 34.286,
+     "zb": 80,
+     "note": "well side of flight 6-13"
+    },
+    {
+     "a": [
+      340.9,
+      261
+     ],
+     "b": [
+      340.9,
+      256
+     ],
+     "za": 80,
+     "zb": 80,
+     "note": "landing 14 return"
+    },
+    {
+     "a": [
+      374,
+      221.4
+     ],
+     "b": [
+      339.5,
+      221.4
+     ],
+     "za": 80,
+     "zb": 80,
+     "note": "living side of landing 14"
+    },
+    {
+     "a": [
+      339.5,
+      254.6
+     ],
+     "b": [
+      279.5,
+      254.6
+     ],
+     "za": 85.714,
+     "zb": 120,
+     "note": "well side of flight 15-20"
+    },
+    {
+     "a": [
+      339.5,
+      221.4
+     ],
+     "b": [
+      279.5,
+      221.4
+     ],
+     "za": 85.714,
+     "zb": 120,
+     "note": "living side of flight 15-20"
+    }
    ]
   }
  ],
@@ -1686,7 +1759,8 @@
    ],
    "h": 36,
    "z": 0,
-   "note": "west balcony edge"
+   "note": "west balcony edge",
+   "style": "bars"
   },
   {
    "a": [
@@ -1699,7 +1773,8 @@
    ],
    "h": 36,
    "z": 0,
-   "note": "SE balcony edge"
+   "note": "SE balcony edge",
+   "style": "bars"
   },
   {
    "a": [
@@ -1739,45 +1814,6 @@
    "h": 36,
    "z": 0,
    "note": "UP landing edge"
-  },
-  {
-   "a": [
-    299.5,
-    341
-   ],
-   "b": [
-    339.5,
-    341
-   ],
-   "h": 36,
-   "z": 14.3,
-   "note": "inner handrail flight 1-4 (approx, flat)"
-  },
-  {
-   "a": [
-    339.5,
-    256
-   ],
-   "b": [
-    339.5,
-    341
-   ],
-   "h": 36,
-   "z": 54.3,
-   "note": "inner handrail flight 6-13 (approx, flat)"
-  },
-  {
-   "a": [
-    289.5,
-    256
-   ],
-   "b": [
-    339.5,
-    256
-   ],
-   "h": 36,
-   "z": 100.0,
-   "note": "inner handrail flight 15-20 (approx, flat)"
   }
  ],
  "furniture": [
@@ -2124,8 +2160,7 @@
   }
  ],
  "assumptions": [
-  "Slab thickness 5\" (not written). Slab plate = full 413x475 outline incl. hatched planter band; holes = stair well [279.5..375.5]x[220..341] and lift shaft.",
-  "Hatched band between outer walls and the 34'-5\"x39'-7\" outline modelled as planter ledge with 4\" parapet 24\" high (height not written).",
+  "Slab thickness 5\" (not written). Slab plate (slab.plate) = outer faces of the walls and balconies (no ledge beyond them at this level, per the elevation renders); slab.poly keeps the 413x475 dimension box; holes = stair well [279.5..375.5]x[220..341] and lift shaft.",
   "Outer wall faces measured, not on outline: N outer y=455 (outline 475 - 1'-8\"), E outer x=381.5 (outline 413 - 2'-7\" = 382, measured 381.6-381.7; 381.5 makes 12'5\"+4\"+8'+6\"+8'+6\" chain exact), S outer y=12, W toilet outer x=1, bedroom-2/passage outer x=18.5, BW bay outer x=5.75.",
   "Lift clear 60x70 snapped to [182,242]x[377,447] (measured 182.3-242.3 x 377.1-447.1) with 8\" shaft walls, matching terrace.json.",
   "Bedroom-1 east wall snapped to 174-178 (flush with lift shaft west face; measured 174.3-178.3).",

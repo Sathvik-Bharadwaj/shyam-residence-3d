@@ -340,103 +340,104 @@
    "id": "c1",
    "x": 12.25,
    "y": 451,
-   "w": 18.0,
-   "d": 8.0,
+   "w": 18,
+   "d": 8,
    "h": 42
   },
   {
    "id": "c2",
    "x": 183,
    "y": 451,
-   "w": 18.0,
-   "d": 8.0
+   "w": 18,
+   "d": 8
   },
   {
    "id": "c3",
    "x": 178,
    "y": 386,
-   "w": 8.0,
-   "d": 18.0
+   "w": 8,
+   "d": 18
   },
   {
    "id": "c4",
    "x": 246,
    "y": 386,
-   "w": 8.0,
-   "d": 18.0
+   "w": 8,
+   "d": 18
   },
   {
    "id": "c5",
    "x": 378,
    "y": 382,
-   "w": 8.0,
-   "d": 18.0
+   "w": 8,
+   "d": 18
   },
   {
    "id": "c6",
    "x": 7.25,
    "y": 376,
-   "w": 8.0,
-   "d": 18.0,
+   "w": 8,
+   "d": 18,
    "h": 42
   },
   {
    "id": "c7",
    "x": 178,
    "y": 223,
-   "w": 8.0,
-   "d": 18.0
+   "w": 8,
+   "d": 18
   },
   {
    "id": "c8",
    "x": 373,
    "y": 218,
-   "w": 18.0,
-   "d": 8.0
+   "w": 18,
+   "d": 8
   },
   {
    "id": "c9",
    "x": 16.5,
    "y": 164,
-   "w": 24.0,
-   "d": 8.0
+   "w": 24,
+   "d": 8,
+   "h": 42
   },
   {
    "id": "c10",
    "x": 173,
    "y": 164,
-   "w": 18.0,
-   "d": 8.0
+   "w": 18,
+   "d": 8
   },
   {
    "id": "c11",
    "x": 378,
    "y": 159,
-   "w": 8.0,
-   "d": 18.0,
+   "w": 8,
+   "d": 18,
    "h": 42
   },
   {
    "id": "c12",
    "x": 22.5,
    "y": 21,
-   "w": 8.0,
-   "d": 18.0
+   "w": 8,
+   "d": 18
   },
   {
    "id": "c13",
    "x": 378,
    "y": 21,
-   "w": 8.0,
-   "d": 18.0,
+   "w": 8,
+   "d": 18,
    "h": 42
   },
   {
    "id": "c14",
    "x": 183,
    "y": 16,
-   "w": 18.0,
-   "d": 8.0
+   "w": 18,
+   "d": 8
   }
  ],
  "openings": [
@@ -531,7 +532,7 @@
    "width": 36,
    "sill": 0,
    "head": 84,
-   "swing": "in-right"
+   "swing": "out-right"
   },
   {
    "id": "o10",
@@ -738,19 +739,51 @@
   "poly": [
    [
     0,
+    216
+   ],
+   [
+    18.5,
+    216
+   ],
+   [
+    18.5,
+    132
+   ],
+   [
+    5.75,
+    132
+   ],
+   [
+    5.75,
+    48
+   ],
+   [
+    18.5,
+    48
+   ],
+   [
+    18.5,
+    12
+   ],
+   [
+    273.5,
+    12
+   ],
+   [
+    273.5,
     0
    ],
    [
-    413,
+    382,
     0
    ],
    [
-    413,
-    475
+    382,
+    455
    ],
    [
     0,
-    475
+    455
    ]
   ],
   "holes": [
@@ -927,7 +960,60 @@
    ]
   ]
  },
- "railings": [],
+ "railings": [
+  {
+   "a": [
+    279,
+    256
+   ],
+   "b": [
+    279,
+    341
+   ],
+   "h": 36,
+   "z": 0,
+   "note": "stair well edge (west)"
+  },
+  {
+   "a": [
+    279,
+    341
+   ],
+   "b": [
+    299,
+    341
+   ],
+   "h": 36,
+   "z": 0,
+   "note": "stair well edge"
+  },
+  {
+   "a": [
+    299,
+    341
+   ],
+   "b": [
+    299,
+    377
+   ],
+   "h": 36,
+   "z": 0,
+   "note": "stair well edge"
+  },
+  {
+   "a": [
+    299,
+    377
+   ],
+   "b": [
+    376,
+    377
+   ],
+   "h": 36,
+   "z": 0,
+   "note": "stair well edge (north)"
+  }
+ ],
  "furniture": [],
  "labels": [
   {
@@ -966,7 +1052,7 @@
   "Scale 0.8 in/pt (verified on 6 written dims, all within 0.2%).",
   "Parapet height 42\" (3'6\") assumed; parapet thickness 4\" as drawn (double line 5.04pt = 4.0in), not 6\".",
   "Roof slab of enclosed rooms (stair head room + lift, multipurpose room incl. seater bay) at z=120 above TF, 5\" thick; top = 497 abs. Skylight = stair-well box 60\"x85\" (x279-339, y256-341) left as a hole in roof_core.",
-  "Terrace floor slab covers the full 413x475 outline (hatched band beyond parapets = slab ledge/projection, no parapet on it), with holes for the stair void (whole SF->TF flight footprint except the TF arrival landing west of x=279) and the lift shaft.",
+  "Terrace floor slab follows the outer faces of the walls and parapets (no ledge beyond them, per the elevation renders), with holes for the stair void (whole SF->TF flight footprint except the TF arrival landing west of x=279) and the lift shaft.",
   "No stair on this level: flight 1-21 shown on sheet is the SF->TF flight (in second.json); nothing rises above TF.",
   "East stair-room windows (4 nos, 24\" wide, drawn blue, untagged on this sheet): assumed W4 2'0\"X5'0\" with sill 3'0\" / head 8'0\" (sheet 3 tags W4 at the same positions with stepped sills 3'0\",5'0\",6'6\",7'6\").",
   "Lift walls drawn 8\" (9.96pt) and kept 8\"; lift continues to TF (lift headroom/machine room) under roof_core. Lift door 36\" wide (opening in drawn wall) x 7'0\" assumed, sliding.",

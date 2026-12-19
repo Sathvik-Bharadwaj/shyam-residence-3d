@@ -6,6 +6,8 @@ import { isTouch, walkApi } from '../scene/WalkControls';
 import { compassRef, touchInput, useStore, type FloorMode } from '../store';
 import { ftIn, K, metres } from '../units';
 import { parseDims } from '../validate';
+import { GraphicsPanel } from './GraphicsPanel';
+import { WalkHud } from './WalkHud';
 
 const TITLE = 'Proposed Residence — Mr. Shyam, Bengaluru · Interactive 3D';
 
@@ -82,8 +84,11 @@ function Panel() {
             {s.showLabels && s.floorMode === 'all' && s.mode === 'orbit' && <div className="note">Pick a floor above to see its room labels.</div>}
             <Toggle label="Furniture" value={s.showFurniture} onChange={(v) => s.set({ showFurniture: v })} />
             <Toggle label="Roof / headroom slabs" value={s.showRoof} onChange={(v) => s.set({ showRoof: v })} />
+            <Toggle label="Surroundings" value={s.showContext} onChange={(v) => s.set({ showContext: v })} hint="Neighbouring buildings, roads and trees" />
             <Toggle label="X-ray walls" value={s.xray} onChange={(v) => { setXray(v); s.set({ xray: v }); }} />
           </section>
+
+          <GraphicsPanel />
 
           <section>
             <h4>Tools</h4>
@@ -206,30 +211,34 @@ function WalkOverlay() {
   const dragLook = useStore((s) => s.dragLook);
   const set = useStore((s) => s.set);
   if (mode !== 'walk') return null;
-  if (locked && dragLook) return (<><LookPad full /><div className="crosshair" /><div className="walk-hint">WASD / arrows move · Shift run · drag to look · Esc to stop</div></>);
+  // crosshair, prompts, minimap and key legend come from <WalkHud/>
+  if (locked && dragLook) return <LookPad full />;
   if (isTouch()) {
     return (
       <>
         <LookPad />
         <Joystick />
-        <div className="walk-hint">Left: move · drag right side: look</div>
         <button className="exit-walk" onClick={() => set({ mode: 'orbit' })}>Exit walk</button>
       </>
     );
   }
-  if (locked) return (<><div className="crosshair" /><div className="walk-hint">WASD / arrows move · Shift run · mouse look · Esc release</div></>);
+  if (locked) return null;
   return (
     <div className="walk-start">
       <div className="card">
         <h3>Walk-through</h3>
-        <p>You are standing outside the main entrance. Walk in and take the stairs between floors.</p>
+        <p>You start on the road in front of the house. Open the gate, walk in, and take the stairs or the lift between floors. Walls, glass, railings and furniture are solid.</p>
         <ul>
           <li><b>W A S D</b> / arrows — move, <b>Shift</b> — run</li>
           <li><b>Mouse</b> — look around</li>
+          <li><b>E</b> (or click) — open / close the door, gate or shutter you are looking at; call the lift</li>
+          <li>In the lift: <b>E</b>, then <b>G · 1 · 2 · T</b> to choose a floor</li>
+          <li><b>M</b> — floor map, <b>H</b> — hide the key legend</li>
           <li><b>Esc</b> — release the mouse to use the panel</li>
         </ul>
         <div className="row">
           <button className="primary" onClick={() => walkApi.lock()}>Click to start walking</button>
+          <button onClick={() => walkApi.respawn()}>Back to the road</button>
           <button onClick={() => set({ mode: 'orbit' })}>Back to orbit</button>
         </div>
       </div>
@@ -317,7 +326,9 @@ function Help() {
           <li><b>Click a room</b> to see its written size, modelled clear size and area.</li>
           <li><b>Floors → Cut-away</b> hides every floor above the one you pick so you can look into it from above. <b>Isolate</b> shows one floor only.</li>
           <li><b>Measure</b>: click two points on any surface. Distances in feet-inches and metres.</li>
-          <li><b>Walk</b>: first-person from the entrance; climb the stairs to move between floors.</li>
+          <li><b>Walk</b>: first-person from the road in front of the house. <b>W A S D</b> move, <b>Shift</b> run, mouse look. Everything is solid — use the doors: look at a door, gate, shutter or the lift button and press <b>E</b> (or click / tap the button) to open or close it.</li>
+          <li><b>Stairs &amp; lift</b>: walk up and down the stairs, or call the lift with <b>E</b>, step in, press <b>E</b> again and choose <b>G · 1 · 2 · T</b>.</li>
+          <li><b>M</b> toggles the floor map, <b>H</b> the key legend, <b>B</b> a subtle head-bob (off by default). In orbit mode, clicking a door, gate or shutter opens / closes it too.</li>
         </ul>
         <p className="muted">Coordinates: origin at the south-west outer corner of the building; North is up on the drawing. Dimensions follow the written dimensions of the drawing.</p>
       </div>
@@ -342,6 +353,7 @@ export function UI() {
       <RoomCard />
       <Compass />
       <WalkOverlay />
+      <WalkHud />
       <ChecksModal />
       <Help />
       {measuring && <div className="tool-hint">Measure: click two points on any surface</div>}

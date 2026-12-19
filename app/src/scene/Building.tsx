@@ -5,10 +5,12 @@ import * as THREE from 'three';
 import { building, visibleFloorIds } from '../model';
 import { getMat, highlightMat, NO_SHADOW } from '../materials';
 import { useStore } from '../store';
+import { Site } from './Site';
 import type { FloorBuild } from '../geometry/build';
 import { K, pointInPoly } from '../units';
+import { FloorOperables, LiftCabin, SimDriver } from './interact/Dynamic';
 
-function Merged({ geoms, cast = true }: { geoms: Record<string, THREE.BufferGeometry>; cast?: boolean }) {
+export function Merged({ geoms, cast = true }: { geoms: Record<string, THREE.BufferGeometry>; cast?: boolean }) {
   return (
     <>
       {Object.entries(geoms).map(([k, g]) => (
@@ -18,30 +20,35 @@ function Merged({ geoms, cast = true }: { geoms: Record<string, THREE.BufferGeom
   );
 }
 
+const topFloorId = building.floors[building.floors.length - 1]?.id;
+
 function Floor({ fb, visible }: { fb: FloorBuild; visible: boolean }) {
   const showFurniture = useStore((s) => s.showFurniture);
   const showRoof = useStore((s) => s.showRoof);
   const showLabels = useStore((s) => s.showLabels);
   const selected = useStore((s) => s.selected);
   const mode = useStore((s) => s.mode);
-  const walkFloor = useStore((s) => s.currentWalkFloor);
   const floorMode = useStore((s) => s.floorMode);
   const activeFloor = useStore((s) => s.activeFloor);
-  // labels only for one storey at a time, otherwise they pile up through the floors
-  const labelsOn = showLabels && visible &&
-    (mode === 'walk' ? walkFloor === fb.id : floorMode !== 'all' && activeFloor === fb.id);
+  // labels only for one storey at a time, otherwise they pile up through the floors (and never while walking)
+  const labelsOn = showLabels && visible && mode === 'orbit' && floorMode !== 'all' && activeFloor === fb.id;
+  const facade = building.facade.byFloor[fb.id];
+  // the top storey's facade dressing is the roof-level canopy / head-room cap / skylight: it follows the roof toggle
+  const facadeOn = fb.id !== topFloorId || showRoof;
 
   return (
     <group visible={visible} userData={{ floorId: fb.id }}>
       <Merged geoms={fb.groups.structure} />
       <Merged geoms={fb.groups.railing} />
       <Merged geoms={fb.groups.glass} cast={false} />
+      <FloorOperables floorId={fb.id} />
       <group visible={showFurniture}>
         <Merged geoms={fb.groups.furniture} />
       </group>
       <group visible={showRoof}>
         <Merged geoms={fb.groups.roof} />
       </group>
+      {facade && <group visible={facadeOn}><Merged geoms={facade} /></group>}
       {fb.rooms.map((r) => r.geometry && (
         <mesh
           key={r.room.id}
@@ -64,26 +71,6 @@ function Floor({ fb, visible }: { fb: FloorBuild; visible: boolean }) {
         fb.labels.map((l, i) => (
           <Html key={'l' + i} position={l.pos} center zIndexRange={[20, 0]} style={{ pointerEvents: 'none' }}>
             <div className="plan-label">{l.text}</div>
-          </Html>
-        ))}
-    </group>
-  );
-}
-
-function Site() {
-  const showLabels = useStore((s) => s.showLabels);
-  const mode = useStore((s) => s.mode);
-  return (
-    <group>
-      <Merged geoms={building.site} cast={false} />
-      <mesh rotation-x={-Math.PI / 2} position={[building.bounds.center.x, -0.06, building.bounds.center.z]} receiveShadow>
-        <circleGeometry args={[400, 48]} />
-        <meshStandardMaterial color="#b9c4a2" roughness={1} />
-      </mesh>
-      {showLabels && mode === 'orbit' &&
-        building.roadLabels.map((l, i) => (
-          <Html key={i} position={l.pos} center zIndexRange={[10, 0]} style={{ pointerEvents: 'none' }}>
-            <div className="road-label">{l.text}</div>
           </Html>
         ))}
     </group>
@@ -115,10 +102,12 @@ export function Building() {
 
   const onClick = (e: ThreeEvent<MouseEvent>) => {
     const st = useStore.getState();
-    if (st.mode === 'walk' && st.locked) return;
+    if (st.mode === 'walk') return;
     if (e.delta > 6) return; // was a drag
     const hit = e.intersections.find((i) => isShown(i.object) && !((i.object as THREE.Mesh).material as THREE.Material)?.transparent);
     if (!hit) return;
+    // doors / shutters / gates handle their own click (they open and close) unless the measure tool is on
+    if (hit.object.userData?.kind === 'operable' && !st.measuring) return;
     e.stopPropagation();
     if (st.measuring) {
       const pts = st.measurePts.length >= 2 ? [] : st.measurePts.slice();
@@ -144,6 +133,8 @@ export function Building() {
       {building.floors.map((fb) => (
         <Floor key={fb.id} fb={fb} visible={vis.has(fb.id)} />
       ))}
+      <LiftCabin />
+      <SimDriver />
       <Site />
     </group>
   );

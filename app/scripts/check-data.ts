@@ -35,7 +35,7 @@ for (const f of b.floors) {
   for (const cat of Object.values(f.groups)) for (const g of Object.values(cat)) { ft += g.attributes.position.count / 3; calls++; }
   tris += ft;
   for (const w of f.warnings) console.log(`WARN  [${f.id}] ${w}`);
-  console.log(`floor ${f.id.padEnd(8)} elev ${f.elevation.toFixed(3)} m  top ${f.top.toFixed(3)} m  tris ${ft}  rooms ${f.rooms.length}  colliders ${f.colliders.length}  walkable ${f.walkable ? 'yes' : 'NO'}`);
+  console.log(`floor ${f.id.padEnd(8)} elev ${f.elevation.toFixed(3)} m  top ${f.top.toFixed(3)} m  tris ${ft}  rooms ${f.rooms.length}  collision tris ${(f.collision?.attributes.position.count ?? 0) / 3}  operables ${f.operables.length}`);
   for (const r of f.rooms) console.log(`        ${r.room.name.padEnd(22)} ${r.dims.w.toFixed(1)}" × ${r.dims.d.toFixed(1)}"  ${r.areaSqft.toFixed(1)} sqft`);
 }
 const sz = b.bounds.max.clone().sub(b.bounds.min);

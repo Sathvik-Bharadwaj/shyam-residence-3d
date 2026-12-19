@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-19T11:04:26.844Z",
+ "generated": "2026-12-19T15:31:37.293Z",
  "summary": {
-  "total": 244,
-  "passed": 224,
+  "total": 243,
+  "passed": 221,
   "failed": 0,
-  "warnings": 20,
+  "warnings": 22,
   "maxErrorPct": 0.4,
   "hardChecks": 204,
   "dataDir": "data",
@@ -202,17 +202,6 @@
    "pass": false,
    "severity": "warn",
    "note": "flagged: written spec is external 6\" / internal 4\""
-  },
-  {
-   "floor": "second",
-   "kind": "wall-thickness",
-   "name": "parapet walls (6)",
-   "expected": "n/a",
-   "actual": "t = 4\"",
-   "errorPct": null,
-   "pass": true,
-   "severity": "info",
-   "note": "not in written spec, informational"
   },
   {
    "floor": "terrace",
@@ -1990,22 +1979,22 @@
    "kind": "outline",
    "name": "E-W span (34'-5\")",
    "expected": "34'-5\" (413\")",
-   "actual": "34'-5\" (413\")",
-   "errorPct": 0,
-   "pass": true,
+   "actual": "31'-10\" (382\")",
+   "errorPct": 7.506,
+   "pass": false,
    "severity": "info",
-   "note": "floor plate (slab) x 0..413, y 0..475; floor may be set back - informational"
+   "note": "floor plate (slab) x 0..382, y 0..455; floor may be set back - informational"
   },
   {
    "floor": "terrace",
    "kind": "outline",
    "name": "N-S span (39'-7\")",
    "expected": "39'-7\" (475\")",
-   "actual": "39'-7\" (475\")",
-   "errorPct": 0,
-   "pass": true,
+   "actual": "37'-11\" (455\")",
+   "errorPct": 4.211,
+   "pass": false,
    "severity": "info",
-   "note": "floor plate (slab) x 0..413, y 0..475; floor may be set back - informational"
+   "note": "floor plate (slab) x 0..382, y 0..455; floor may be set back - informational"
   },
   {
    "floor": "ground",
@@ -2049,7 +2038,7 @@
    "errorPct": 0.47,
    "pass": true,
    "severity": "info",
-   "note": "1\" raster: external+internal wall footprints (outer faces) + space they enclose + room polys, minus rooms with floor parking/terrace/grass; parapets ignored; slab.poly area 1362.3 sqft. Pass band ±5% (statement rounding/convention unknown)"
+   "note": "1\" raster: external+internal wall footprints (outer faces) + space they enclose + room polys, minus rooms with floor parking/terrace/grass; parapets ignored; slab.poly area 1165.5 sqft. Pass band ±5% (statement rounding/convention unknown)"
   },
   {
    "floor": "all",
